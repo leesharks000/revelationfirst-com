@@ -1,0 +1,177 @@
+# The Raised Nero: A Philological Note on Where the Dead Emperor's Return Comes From
+
+*Working file v0.1, 18 December 2026. Not deposited. Byline and venue to be settled at deposit.*
+
+At Lee's word, 21:58 ET: "philological note. further research. currently, the traceably identifiable source of the idea nero will return is victorious' reading of revelation."
+
+## 0. The claim and its bound
+
+0.1. Two ideas go under one modern name, "Nero redivivus":
+- a **living Nero**, who did not die, or whose death is uncertain, hidden in the East and coming back;
+- a **raised Nero**, dead and brought back from death.
+
+0.2. The living Nero is attested outside Revelation from the year of his death, and it is Roman. Nothing in this note disputes it.
+
+0.3. The raised Nero is attested only in readers of Revelation. The first datable one is Victorinus of Pettau, at Rev 13:3, and he shows the derivation in the sentence itself: "Neronem dicit … hunc ergo deus suscitatum mittere" (§4.1). With the witnesses seated so far, the traceably identifiable source of the raised Nero is Victorinus' reading of Revelation 13:3.
+
+0.4. The late date of Revelation uses the raised Nero as a later "form" of the legend, and dates the book by it (§1). If the form is first found as a reading of Revelation, it cannot date Revelation.
+
+0.5. Not claimed:
+- that the living-Nero legend is late or invented;
+- that Revelation's beast is or is not Nero;
+- that nothing before Victorinus makes Nero an apocalyptic figure. The Sibyl does (§2.4), and so does the Ascension of Isaiah (§5), but each in a form other than raised.
+
+## 1. The received reading, in full
+
+1.1. **Swete 1906** (`swete-apocalypse-1906`, apocalypseofstj00swet.ocr.txt).
+- The date: "There are other indications of date which are more definite, and point in the same direction" (l. 6061–6062), the direction being Domitian. First among them, "the legend of Nero redivivus is in full view of the Apocalyptist in more than one passage (xiii. 3, 12, 14, xvii. 8)" (l. 6063–6064).
+- The evidence he gives for the legend is of a living Nero.
+  - Tacitus, *Hist.* 2.8: "vivere eum fingentibus credentibusque".
+  - Dio Chrysostom: "even under Trajan the belief that he was yet living was still general" (l. 6126), with "καὶ νῦν ἔτι πάντες ἐπιθυμοῦσι ζῆν, οἱ δὲ πλεῖστοι καὶ οἴονται".
+- Then he reads Revelation: "Nero is dead, but the stroke of his death is healed (xiii. 3, 12)" (l. 6129–6130).
+- At 13:3 the commentary moves in one phrase from one idea to the other. The rumour was "that he was still alive, and in hiding" (l. 34842–34843); then "The legend of Nero's survival or resuscitation took root" (l. 34847–34848). The "or" carries the change.
+- At 17:11 he grants it: the eighth is "a Nero redivivus though not in the sense which popular rumour attached to the phrase" (l. 42341–42344).
+
+1.2. **Bousset 1906** (`bousset-offenbarung-1906`, dieoffenbarungjo0000bous.ocr.txt; Fraktur OCR, normalized here; the OCR strings are in the check file).
+- He finds the date in a change of form. Ch. 17's source "noch einfach das Wiederkommen Neros von den Parthern erwartet". Against it, Revelation's last hand knows "eine andre und doch wohl spätere Form der Nerosage …, derzufolge Nero als das höllische Untier aus dem Abgrund erscheint, also aus dem Totenreich wiederkehrt" (l. 8330–8334).
+- The change he takes to be late: "wahrscheinlich ist es doch, daß jene Umwandelung der Nerosage erst in einer Zeit vor sich ging, als die Erwartung von der Wiederkunft Neros mit den Parthern eine gewisse Zeit — sagen wir einmal etwa ein Menschenalter — … unwahrscheinlich geworden war. Damit aber kämen wir wieder an das Ende der Regierungszeit Domitians!" (l. 8346–8352).
+- He grants the step is unmeasured: "Wir können mit unsern Mitteln die Geschichte der Nerosage kaum mit voller Sicherheit festlegen" (l. 8334, 8346). In the note: "Die Bestimmung ist approximativ gemeint. Die Sage kann schließlich schon viel früher entstanden sein" (l. 8384–8385).
+
+1.3. **Charles 1900** (`ascension-of-isaiah-charles-1900`, ascensionofisaia00unse.ocr.txt), on the Ascension's form.
+- "In due time the belief that Nero was still alive in the East began to die" (l. 2699–2700). The latest pretender, in 88, dates its decline (l. 2704).
+- Then: "Either Beliar must come in the form of the dead Nero, or Nero must be recalled to life by a Satanic miracle. The first course is adopted by the writer of the Ascension, the second by the author of Rev. xiii, xvii. 8, 11" (l. 2745–2748).
+- On Charles's own account, the raised Nero's first representation is Revelation.
+
+1.4. The received argument, put together:
+1. There was a living-Nero legend.
+2. A later form had him raised from the dead.
+3. Revelation shows the later form.
+4. So Revelation is late.
+
+The evidence for (1) is external. The evidence for (2) is (3), Revelation read as the raised Nero. The lateness of (2) is "wahrscheinlich" and turns on how long the living form lasted. Step (2) is not attested outside the text it dates.
+
+## 2. The living Nero: the witnesses outside Revelation, read at their seats
+
+2.1. **Suetonius, *Nero* 57** (`suetonius-claudius-to-domitian`, suetonius-nero.txt).
+- 57.1 (l. 328): some kept up edicts "quasi uiuentis et breui magno inimicorum malo reuersuri", as of one living and soon to return. In the same sentence, "non defuerunt qui per longum tempus uernis aestiuisque floribus tumulum eius ornarent". The Roman account has a tomb.
+- 57.2 (l. 330): "post uiginti annos … qui se Neronem esse iactaret".
+
+2.2. **Tacitus.**
+- *Hist.* 2.8 (`tacitus`, historiae.txt l. 202): in 69 Achaia and Asia were alarmed "velut Nero adventaret, vario super exitu eius rumore eoque pluribus vivere eum fingentibus credentibusque".
+- *Hist.* 1.2 (l. 6): "mota prope etiam Parthorum arma falsi Neronis ludibrio".
+
+2.3. **Dio Chrysostom, *Or.* 21.10** (`dio-chrysostom-arnim-ii`, l. 18229–18233; OCR ϑ for θ).
+- How he died "οὐδέπω … δῆλόν ἐστιν".
+- "καὶ νῦν ἔτι πάντες ἐπιθυμοῦσι ζῆν. οἱ δὲ πλεῖστοι καὶ οἴονται, καίπερ τρόπον τινὰ οὐχ ἅπαξ αὐτοῦ τεθνηκότος, ἀλλὰ πολλάκις μετὰ τῶν σφόδρα οἰηθέντων αὐτὸν ζῆν."
+- He has died "not once but many times", with those who believed him alive. These are the pretenders' deaths. The belief is in a living Nero.
+
+2.4. **The Sibyl** (Geffcken 1902, `second-temple-pseudepigrapha`, oracula-sibyllina-geffcken-1902.ocr.txt; OCR ϑ and χ for θ and κ).
+- 4.119–121 (l. 8329–8331): the great king "φεύξετ’ ἄφαντος ἄπυστος ὑπὲρ πόρον Εὐφρήταο", fled and unseen.
+- 5.33–34 (l. 8751–8752): "ἀλλ’ ἔσται καὶ ἄιστος ὀλοίιος· εἶτ’ ἀνακάμψει ἰσάζων θεῷ αὐτόν". He vanishes (ἄιστος) and returns making himself equal to God. Here is an apocalyptic Nero, and he is not raised.
+- 5.363–364 (l. 9723–9724): "ἥξει δ’ ἐκ περάτων γαίης μητροκτόνος ἀνὴρ φεύγων".
+- 8.70–71 (l. 11033–11034): "ὅταν γ’ ἐπανέλθῃ ἐκ περάτων γαίης ὁ φυγὰς μητροκτόνος".
+- In every passage he is a fugitive from the ends of the earth.
+
+2.5. **Lactantius, *De mortibus persecutorum* 2.7–8** (`lactantius`, lactantius-mortibus.txt l. 36–38).
+- 2.7: the tyrant "nusquam repente comparuit, ut ne sepulturae quidem locus in terra tam malae bestiae appareret". The tomb Suetonius describes is gone.
+- 2.8: "unde illum quidam deliri credunt esse translatum ac uiuum reseruatum, Sibylla dicente matricidam profugum a finibus terrae esse uenturum … quod nefas est credere". It is the living form, taken from the Sibyl, and refused.
+
+2.6. In each of these the returning Nero is alive. None has him dead and raised.
+
+## 3. Revelation's figure, read as written
+
+3.1. Revelation does not name Nero.
+- 13:3: "μίαν ἐκ τῶν κεφαλῶν αὐτοῦ ὡς ἐσφαγμένην εἰς θάνατον, καὶ ἡ πληγὴ τοῦ θανάτου αὐτοῦ ἐθεραπεύθη".
+- 17:8: "τὸ θηρίον ὃ εἶδες ἦν καὶ οὐκ ἔστιν, καὶ μέλλει ἀναβαίνειν ἐκ τῆς ἀβύσσου"; 17:11: "ὃ ἦν καὶ οὐκ ἔστιν, καὶ αὐτὸς ὄγδοός ἐστιν καὶ ἐκ τῶν ἑπτά ἐστιν" (`gnt-nestle1904`, Rev.txt).
+
+3.2. The book supplies the figure from itself.
+- The head "ὡς ἐσφαγμένην" answers the Lamb "ἑστηκὸς ὡς ἐσφαγμένον" (5:6).
+- "ἦν καὶ οὐκ ἔστιν, καὶ μέλλει" answers "ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος" (1:4, 8; at 4:8 in the order "ὁ ἦν καὶ ὁ ὢν καὶ ὁ ἐρχόμενος").
+- The beast's death and return are the counterfeit of the Lamb's and of the coming one's. Nothing in the figure needs a legend.
+
+3.3. The first extant reader of the number does not see Nero. Irenaeus, *Adv. haer.* 5.30.3 (`irenaeus-adversus-haereses`, harvey-ii.ocr.txt l. 34531–34538), offers ΕΥΑΝΘΑΣ, ΛΑΤΕΙΝΟΣ and ΤΕΙΤΑΝ for 13:18, "sed nihil de eo affirmamus". There is no Nero among them.
+
+## 4. The raised Nero: every witness a reader of Scripture
+
+4.1. **Victorinus of Pettau, *In Apocalypsin*, at 13:3** (`victorinus-pettau-csel-49`, victoriniepiscop49victuoft.ocr.txt).
+- Victorinus' own edition (l. 8816–8819): "Unum autem de capitibus occisum in mortem et plaga mortis eius curata est: Neronem dicit. constat enim, cum eundem insequeretur equitatus missus a senatu, ipsum sibi gulam succidisse. hunc ergo deus suscitatum mittere".
+- Jerome's recension (l. 8856–8860): "hunc ergo suscitatum deus mittere".
+- The sentence runs in four steps:
+  1. the verse;
+  2. the identification ("Neronem dicit");
+  3. the Roman death, a suicide ("constat");
+  4. the conclusion ("ergo"): God will send him raised.
+- The raised Nero is the verse, read as Nero, put together with the fact of his death. Victorinus is also the first extant reader to make the head Nero.
+
+4.2. **Commodian** (`commodian-csel-15`, commodian.ocr.txt; his date is disputed and not argued here).
+- *Instructiones* 1.41.7 (l. 4792): "Cum fuerit autem Nero de inferno leuatus". The chapter's frame is Revelation's: "Tunc Babylon meretrix … incinefacta fauilla" (1.41.12, l. 4802).
+- *Carmen apologeticum* 825–830 (Dombart's count; l. 11971–11979): "Ex infero redit, qui fuerat regno praeceptus / Et diu seruatus cum pristino corpore notus. / Dicimus hunc autem Neronem esse uetustum, / Qui Petrum et Paulum prius puniuit in urbe. / Ipse redit iterum sub ipso saeculi fine / Ex locis apocryphis, qui fuit reseruatus in ista."
+- Both forms are joined in one figure: from the underworld, and kept in hidden places. It stands inside a Revelation eschatology.
+
+4.3. **Sulpicius Severus, *Chronica* 2.29.5–6** (`sulpicius-severus-csel-1`, sulpicius.ocr.txt l. 5131–5136).
+- "incertum an ipse sibi mortem consciuerit: certe corpus illius non repertum. unde creditur, etiam si se gladio ipse transfixerit, curato uulnere eius seruatus, secundum illud, quod de eo scriptum est: et plaga mortis eius curata est, sub saeculi fine mittendus, ut mysterium iniquitatis exerceat."
+- The warrant is given: "secundum illud, quod de eo scriptum est", followed by Rev 13:3 quoted. The healed wound comes from the verse. "mysterium iniquitatis" is 2 Thess 2:7. The body "non repertum" goes against Suetonius' tomb (§2.1).
+
+4.4. **Augustine, *De civitate Dei* 20.19.3** (`augustine-civitate-dei-dombart-ii`, civitate-dei-ii.ocr.txt l. 20414–20423).
+- Some read 2 Thess 2:7 as Nero: "Neronem voluerit intellegi, cuius iam facta velut Antichristi videbantur".
+- Then: "Unde nonnulli ipsum resurrecturum et futurum Antichristum suspicantur; alii vero nec occisum putant, sed subtractum potius … et vivum occultari".
+- The raised form follows from a reading ("Unde"). The living form is set beside it.
+
+4.5. Each witness to the raised Nero marks the derivation in his own words: "ergo" after the verse (Victorinus); "secundum illud, quod de eo scriptum est" (Sulpicius); "Unde" after the reading (Augustine). Commodian's form stands inside the book's own frame. None reports the raised Nero as a popular belief independent of Scripture. The only popular belief any of them reports is the living one: Lactantius' "quidam deliri", Augustine's "alii".
+
+## 5. The Ascension of Isaiah: an apocalyptic power in Nero's form
+
+5.1. *Asc. Isa.* 4.2 (Charles 1900, l. 4132–4135, 4178): "Beliar … will descend from his firmament in the likeness of a man, a lawless king, the slayer of his mother". This is a demon in the likeness of the matricide, not Nero raised.
+
+5.2. Charles dates this form by the decline of the living belief, and gives the raised form to Revelation (§1.3).
+
+## 6. What follows
+
+6.1. The raised Nero cannot date Revelation. The received argument's later form (§1.4, step 2) is first found as Revelation, read as it (Charles), or read out of it (Victorinus, Sulpicius).
+
+6.2. Granting the identification, the living-Nero legend bounds the book after 68, and no later.
+
+6.3. The direction runs from Revelation's figure to the raised Nero, not from a legend to Revelation. The witnesses to the raised form cite the verse as its warrant.
+
+6.4. The eschatological Nero, the beast or Antichrist made Nero, is also first named by Victorinus ("Neronem dicit"). The first extant reader of 13:18 names three other candidates and affirms none (§3.3).
+
+6.5. The label "Nero redivivus" sets the raised form over witnesses who give the living one. Swete's "survival or resuscitation" and his "not in the sense which popular rumour attached to the phrase" are the received reading admitting it.
+
+## 7. Who has asked
+
+Searched 18 December. Nothing read beyond publicly available pages.
+- Malik, *The Nero-Antichrist* (Cambridge 2020): the Nero-Antichrist paradigm is a product of late antiquity, Revelation's commentators reading Nero back into the book, Victorinus first.
+- Bauckham, *The Climax of Prophecy* (1993), ch. 11: the legend is real and John uses it. The death and return are John's parody of the Lamb.
+- van Henten, "Nero Redivivus Demolished: The Coherence of the Nero Traditions in the Sibylline Oracles", *JSP* 21 (2000) 3–17; Klauck, "Do They Never Come Back? Nero Redivivus and the Apocalypse of John", *CBQ* (2001). Not read (paywalled); their arguments are not reported.
+- Not found: the dating consequence of §6.1.
+
+## 8. Bounds, and what would falsify
+
+8.1. **Falsifier:** a witness to Nero dead and raised that is independent of Revelation and earlier than Victorinus.
+
+8.2. Dates given here are the received ones and are not argued: Victorinus late third century; Sulpicius' *Chronica* about 403; Augustine's book 20 in the 420s. Commodian's date is disputed. If Commodian is earlier than Victorinus, he is the first witness. The claim then stands as "readers of Revelation", not as "Victorinus".
+
+8.3. **Not seated, and owed:**
+- Dio Cassius on the pretenders (64.9; 66.19, through Xiphilinus);
+- Zonaras 11.18;
+- Tacitus, *Hist.* 1.78 (in the seat, not read here);
+- Jerome on Daniel;
+- Hippolytus, *De antichristo*;
+- the Greek commentators on Revelation (Oecumenius is seated, not read here), Andrew of Caesarea, Tyconius by way of Beatus;
+- the Christian layers of Sib. Or. 8.
+
+8.4. What Lee's sentence says and what the seats give: the idea that Nero will *return* is Roman, of 68–69, and of a living Nero (Suetonius' "reuersuri"). The idea that Nero will return *raised from death* is, at the seats, first traceable to Victorinus' reading of Revelation 13:3.
+
+## Seats
+
+New seats (18 December, seated, not deposited):
+- `sulpicius-severus-csel-1` (Halm 1866);
+- `commodian-csel-15` (Dombart 1887);
+- `augustine-civitate-dei-dombart-ii` (Dombart, 2nd ed., 1892);
+- `dio-chrysostom-arnim-ii` (von Arnim 1896).
+
+Earlier seats used:
+- `victorinus-pettau-csel-49`, `suetonius-claudius-to-domitian`, `tacitus`, `lactantius`, `second-temple-pseudepigrapha` (Geffcken);
+- `ascension-of-isaiah-charles-1900`, `irenaeus-adversus-haereses`, `swete-apocalypse-1906`, `bousset-offenbarung-1906`, `gnt-nestle1904`.
+
+Every quotation is checked against its seat in `counts/v01-quotes-check.txt`.
