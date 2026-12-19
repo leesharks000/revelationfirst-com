@@ -103,6 +103,20 @@ P = {
          'Its witnesses are read at the archive\'s seats, four of them seated for it (Victorinus, Origen, Orosius, Cassius Dio). It extends <a href="/both-ways/">Both Ways</a>, <a href="/does-the-way-we-read-the-epistles-make-sense/">Does the Way We Read the Epistles Make Sense?</a> and <a href="https://www.alexanarch.org/s/records/1858/">What the Letter Can Date</a> (#1858); '
          'its relations are counted by <a href="/relations/introduction/">the Open Relations Instrument</a>.'),
    nav=[("/both-ways/", "Both Ways"), ("/relations/", "Open Relations Instrument"), ("/library/", "Library")]),
+ "nero": dict(
+   path="if-nero-came-back-as-a-zombie", name="IF-NERO-CAME-BACK-AS-A-ZOMBIE-v1.0.md", num=1860, axn="AXN:0E4C.PHILOLOGICAL.🎪🕔🏁🟠🧫🔚", ver="v1.0",
+   code="EA-REVFIRST-NERO-01", date="2026-12-18", date_human="18 December 2026",
+   title="If Nero Came Back As a Zombie...: A Philological Note on Where the Dead Emperor's Return Comes From",
+   byline="Lee Sharks",
+   authors=[{"@type": "Person", "name": "Lee Sharks"}],
+   typ="ScholarlyArticle",
+   desc=("Two ideas go under the one name \u2018Nero redivivus\u2019: a living Nero, hidden in the East and coming back, and a raised Nero, dead and brought back from death. "
+         "The living Nero is Roman and attested from 68\u201369, and in every witness he is alive. The raised Nero is attested only as exegesis of Scripture, first and explicitly in Victorinus of Pettau at Revelation 13:3: \u2018hunc ergo deus suscitatum mittere\u2019. "
+         "The late date of Revelation dates the book by that later form, which is first found as Revelation read as it or read out of it."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1860/">#1860</a>, with its working notebook attached (the quotation check and its runs). '
+         'The working file continues at <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/nero/THE-RAISED-NERO.md">unfolding/notebook/work/nero</a>. '
+         'It extends row C2 of <a href="/the-pauline-priority-ledger/">The Pauline Priority Ledger</a>. Four witnesses were seated for it (Sulpicius Severus, Commodian, Augustine, Dio Chrysostom).'),
+   nav=[("/the-pauline-priority-ledger/", "The Pauline Priority Ledger"), ("/relations/", "Open Relations Instrument"), ("/library/", "Library")]),
  "circuit": dict(
    path="the-circuit", name="THE-CIRCUIT-v1.0.md", num=1856, axn="AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨", ver="v1.0",
    code="EA-REVFIRST-CIRCUIT-01", date="2026-12-16", date_human="16 December 2026",
