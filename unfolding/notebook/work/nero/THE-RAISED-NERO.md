@@ -1,6 +1,6 @@
 # If Nero Came Back As a Zombie...: A Philological Note on Where the Dead Emperor's Return Comes From
 
-*Working file v0.2, 18 December 2026 (title at Lee's word, 22:31). Not deposited. Byline and venue to be settled at deposit.*
+*Working file v0.3, 18 December 2026 (title at Lee's word, 22:31). Not deposited. Byline and venue to be settled at deposit.*
 
 At Lee's word, 21:58 ET: "philological note. further research. currently, the traceably identifiable source of the idea nero will return is victorious' reading of revelation."
 
@@ -139,6 +139,22 @@ None reports the raised Nero as a popular belief independent of Scripture. The o
 
 5.2. Charles dates this form by the decline of the living belief, and gives the raised form to Revelation (§1.3).
 
+5.3. **Is the Ascension's Nero drawn from Revelation?** At Lee's question of 22:39, whether the source for the Sibyl's and the Ascension's Neros is Revelation. Charles's own commentary on Asc. Isa. 4 sets out the contacts, and calls them parallels:
+- the powers of the world gathered: "A closer parallel is to be found in Rev. xvi. 14" (l. 4252–4253);
+- signs: "perform signs and lying wonders (Rev. xiii. 14, xix. 20; 2 Thess. ii. 9)" (l. 4289);
+- worship: "Cf. Rev. xiii. 4, 8, 12";
+- the image: 4.11 "he will set up his image before him in every city" (l. 4332), with the note "In Rev. xiii. 14 the false prophet commanded those 'that dwell on the earth, that they should make an image to the beast, who hath the stroke of the sword and lived,' i.e. Nero redivivus" (l. 4344–4347);
+- the period: 4.12's "three years and seven months and twenty-seven days" set beside Revelation's forty-two months and 1260 days.
+
+Charles asks the dependence question for other books and answers it. The text "is dependent on Matt. xv. 13" in point of diction (l. 4212), and 4.16–17 "is certainly derived from 2 Cor. v" (l. 4217). For Revelation, with more contacts, the word is "parallel". On his dating the Testament's form is "at all events not later than 90–100 A.D." (l. 2716–2717), which puts it alongside the received date of Revelation. On the late date the dependence question cannot arise. On an early Revelation it is open. The Ascension's Beliar in Nero's form then sits downstream of Revelation's beast, with the beast's image, its worship, its signs and its period.
+
+5.4. **The Sibyl.**
+- Book 8 (lines 1–216, under Marcus Aurelius) has been read as a Christian redaction "probably under the influence of the book of Revelation". That is Collins in *OTP* 1:415–416, as reported in a public summary; not read.
+- Books 4 (after 79, for Vesuvius) and 5 (before Hadrian's war, on the received dates) are taken as Jewish and independent, and are cited as the legend's witnesses toward Revelation. Klauck's "missing link", as reported by Tonstad (2008), is the Sibylline material between legend and Revelation.
+- Their Nero is the living fugitive (§2.4), so on the raised form they are not in question.
+- Book 5 has one contact worth setting down: "ἥξει δ’ οὐρανόθεν ἀστὴρ μέγας εἰς ἅλα δῖαν καὶ φλέξει πόντον βαθὺν αὐτήν τε Βαβυλῶνα" (5.158–159, l. 9100–9101; OCR ϑ, and "ὅϊαν" for δῖαν). Against it, Rev 8:10 "ἔπεσεν ἐκ τοῦ οὐρανοῦ ἀστὴρ μέγας καιόμενος", 8:8 "ὡς ὄρος μέγα πυρὶ καιόμενον ἐβλήθη εἰς τὴν θάλασσαν", and Babylon burned (ch. 18). No direction is claimed here.
+- Not found in the search: the question put the other way, whether the Sibyl's Nero passages (books 4, 5) were written with Revelation in view. On the received late date it cannot be asked for book 4 (about 80). On an early Revelation it can.
+
 ## 6. What follows
 
 6.1. The raised Nero cannot date Revelation. The received argument's later form (§1.4, step 2) is first found as Revelation, read as it (Charles), or read out of it (Victorinus, explicitly). A resurrection inferred from Revelation cannot then serve as independent evidence for dating Revelation.
@@ -157,6 +173,7 @@ Searched 18 December. Nothing read beyond publicly available pages.
 - Malik, *The Nero-Antichrist* (Cambridge 2020): the Nero-Antichrist paradigm is a product of late antiquity, Revelation's commentators reading Nero back into the book, Victorinus first.
 - Bauckham, *The Climax of Prophecy* (1993), ch. 11: the legend is real and John uses it. The death and return are John's parody of the Lamb.
 - van Henten, "Nero Redivivus Demolished: The Coherence of the Nero Traditions in the Sibylline Oracles", *JSP* 21 (2000) 3–17; Klauck, "Do They Never Come Back? Nero Redivivus and the Apocalypse of John", *CBQ* (2001). Not read (paywalled); their arguments are not reported.
+- Tonstad, "Appraising the Myth of Nero Redivivus in the Interpretation of Revelation", *AUSS* 46 (2008) 175–199 (public). On the publisher's page as read: Nero is absent from the earliest interpretations; Irenaeus does not mention him for 666; the first known Nero reading is Victorinus. He also raises doubts about the commentary's text, with later interpolation. The passage here at 13:3 stands in Victorinus' own edition as Haussleiter prints it, as well as in Jerome's recension (§4.1).
 - Not found: the dating consequence of §6.1.
 
 ## 8. Bounds, and what would falsify
@@ -192,6 +209,7 @@ Every quotation is checked against its seat in `counts/v01-quotes-check.txt` (v0
 
 ## Versions
 
+- **v0.3** (18 December 2026, about 23:00 ET). At Lee's question of 22:39 ("has it been asked whether the source for the sibyl and ascension of isaiah neros is revelation?"): §5.3, the Ascension against Rev 13 in Charles's own notes; §5.4, the Sibyl; §7, Tonstad 2008.
 - **v0.2** (18 December 2026, about 22:45 ET).
   - Title at Lee's word, 22:31: "If Nero Came Back As a Zombie...".
   - A review, checked against the text and accepted:

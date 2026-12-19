@@ -51,6 +51,17 @@ K = [("§1.1 Swete date", SW, 6061, 6062, "There are other indications of date w
      ("§3.1 Rev 13:3", "gnt-nestle1904/text/Rev.txt", 215, 215, "μίαν ἐκ τῶν κεφαλῶν αὐτοῦ ὡς ἐσφαγμένην εἰς θάνατον, καὶ ἡ πληγὴ τοῦ θανάτου αὐτοῦ ἐθεραπεύθη"),
      ("§3.1 Rev 17:8", "gnt-nestle1904/text/Rev.txt", 287, 287, "τὸ θηρίον ὃ εἶδες ἦν καὶ οὐκ ἔστιν, καὶ μέλλει ἀναβαίνειν ἐκ τῆς ἀβύσσου"),
      ("§3.1 Rev 17:11", "gnt-nestle1904/text/Rev.txt", 290, 290, "ὃ ἦν καὶ οὐκ ἔστιν, καὶ αὐτὸς ὄγδοός ἐστιν καὶ ἐκ τῶν ἑπτά ἐστιν"),
+     ("§5.3 Charles Rev 16:14", CH, 4252, 4253, "A closer parallel is to be found in Rev. xvi. 14"),
+     ("§5.3 Charles signs", CH, 4288, 4289, "and perform signs and lying wonders (Rev. xiii. 14, xix."),
+     ("§5.3 Charles worship", CH, 4300, 4330, "Of. Rev. xiii. 4, 8, 12"),
+     ("§5.3 Asc 4.11 image", CH, 4332, 4333, "And he will set up his image before him in"),
+     ("§5.3 Charles image note", CH, 4344, 4347, "In Rev. xiii. 14 the false prophet commanded those ‘that dwell on the earth, that they should make an image to the beast, who hath the stroke of the sword and lived,’ i.e. Nero redivivus"),
+     ("§5.3 Charles Matt", CH, 4212, 4212, "dependent on Matt. xv. 13"),
+     ("§5.3 Charles 2 Cor", CH, 4217, 4217, "is certainly derived from 2 Cor. v"),
+     ("§5.3 Charles date", CH, 2716, 2717, "all events not later than go-100 4.D."),
+     ("§5.4 Sib 5.158-159", GE, 9100, 9101, "ἥξει δ᾽ οὐρανόϑεν ἀστὴρ μέγας εἰς ἅλα ὅϊαν καὶ φλέξει πόντον βαϑὺν αὐτήν τε Βαβυλῶνα"),
+     ("§5.4 Rev 8:10", "gnt-nestle1904/text/Rev.txt", 1, 99999, "ἔπεσεν ἐκ τοῦ οὐρανοῦ ἀστὴρ μέγας καιόμενος"),
+     ("§5.4 Rev 8:8", "gnt-nestle1904/text/Rev.txt", 1, 99999, "ὡς ὄρος μέγα πυρὶ καιόμενον ἐβλήθη εἰς τὴν θάλασσαν"),
      ("§3.2 Rev 5:6", "gnt-nestle1904/text/Rev.txt", 88, 88, "Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον")]
 bad = 0
 for lab, f, a, b, s in K:
