@@ -377,7 +377,7 @@
 - On its own:
   - Dio and Suetonius record action against a Roman household on a charge of Jewish ways.
   - Pliny gives an interval in Bithynia.
-  - The Christian witnesses name Domitian a persecutor.
+  - The church's own witnesses name Domitian a persecutor.
   - The extent of a general persecution has been doubted in modern study (Thompson 1990 is the usual citation; to verify).
 - Programme:
   - 1 Clem 1.1 is treated in #1858, through Lightfoot's note to 1.1 (that the language "accurately describes the persecution … under Domitian").
@@ -976,14 +976,14 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 
 **R14. The price.**
 - Received account: the Delphi inscription dates Gallio to 51–52. Through Acts 18 that dates Paul's first stay in Corinth, and 1 Thessalonians about 50 (A1).
-- The programme's argument: absolute priority is "a priced hypothesis, and its price can now be stated exactly: the documentary status of the Acts correlation" (#1810 §2.4, from #1735 §II.2). "The Delphi inscription is such an anchor for Gallio’s tenure; it is not such an anchor for 1 Thessalonians, which it reaches only through Acts" (#1735).
+- The programme's argument: absolute Revelation priority (the book before every letter) is "a priced hypothesis, and its price can now be stated exactly: the documentary status of the Acts correlation" (#1810 §2.4, from #1735 §II.2). "The Delphi inscription is such an anchor for Gallio’s tenure; it is not such an anchor for 1 Thessalonians, which it reaches only through Acts" (#1735).
 - Defeat condition: "Absolute priority is defeated by an external or material anchor – not by the corpus’s self-narrated chronology – placing the composition of any Pauline letter before the earliest plausible date of Revelation’s received form" (#1755).
 - Where they part: the received order is priced the same way and does not state its price. Its price is the same correlation (§1a).
 - Status: **ARGUED** (#1735 §II; #1755; #1810).
 
 **R15. The least release.**
 - Received account: holds all its links at once: the Irenaean date, the Gallio episode, and the joining of 1 Thessalonians to the Corinthian visit.
-- The programme's argument: "On the paper's own audit, the least release is C₁ together with one of C₂ or C₃" (#1810). C₁ is the Irenaean Domitianic date, C₂ the Gallio episode, C₃ the correlation of 1 Thessalonians with the Corinthian residence. Releasing the date alone does not give absolute priority: one Pauline link has to go with it.
+- The programme's argument: "On the paper's own audit, the least release is C₁ together with one of C₂ or C₃" (#1810). C₁ is the Irenaean Domitianic date, C₂ the Gallio episode, C₃ the correlation of 1 Thessalonians with the Corinthian residence. This is the least the received order must give up for absolute Revelation priority to stand; it is not a condition of Pauline priority. Releasing the date alone does not give absolute Revelation priority: one Pauline link has to go with it.
 - Where they part: the release set says exactly how little absolute priority needs, and exactly where it is exposed. The received order rarely states which links it could not lose.
 - Status: **ARGUED** (#1810 l. 567).
 
@@ -1237,7 +1237,11 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
-- **v1.1** (18 December 2026, about 21:50 ET, working file; the deposit #1859 stands at v1.0). At Lee's questions of 21:28 and 21:31 ("i certainly hope we're not contributing to further made up bullshit"), C2 read at the seats: Suetonius *Nero* 57.1–2, Tacitus *Hist.* 1.2 and 2.8, *Sib. Or.* 4.119–121, Lactantius *De mort. pers.* 2.8, and the Ascension of Isaiah 4.2. The legend is real and Roman, and of a living Nero. The dead-and-raised form the late date needs is not in those witnesses; it is read out of Revelation and then used to date it. Revelation's own source for the figure is the Lamb and the one who is coming (5:6; 1:4, 8; 4:8).
+- **v1.1** (18 December 2026, about 21:50–22:20 ET, working file; the deposit #1859 stands at v1.0). Three more points, from the ChatGPT reading of #1859 seated as a capture (`ledger-1859-ask-arguments-chatgpt-20261218`):
+  - R14 and R15 now say whose absolute priority. The reading had turned the least release into a condition of Pauline priority, and the rows had said only "absolute priority".
+  - B8: "The Christian witnesses" in the ledger's own voice becomes "The church's own witnesses".
+  - C2, as follows.
+  At Lee's questions of 21:28 and 21:31 ("i certainly hope we're not contributing to further made up bullshit"), C2 read at the seats: Suetonius *Nero* 57.1–2, Tacitus *Hist.* 1.2 and 2.8, *Sib. Or.* 4.119–121, Lactantius *De mort. pers.* 2.8, and the Ascension of Isaiah 4.2. The legend is real and Roman, and of a living Nero. The dead-and-raised form the late date needs is not in those witnesses; it is read out of Revelation and then used to date it. Revelation's own source for the figure is the Lamb and the one who is coming (5:6; 1:4, 8; 4:8).
 - **v1.0** (18 December 2026, deposited as #1859, AXN:0E4A). At Lee's word, 20:43: byline Talos Morrow; deposited on alexanarch, with its own page on revelationfirst.com, linked into the Open Relations Instrument where relevant. The text is v0.14 with the head, the status lines and the version note changed; the working notebook is attached as pauline-priority-ledger-notebook.zip.
 - **v0.14** (18 December 2026, about 19:30 ET). At Lee's word, 19:09 ("lets onward to finish").
   - A12 engaged at full strength: what the "I" dates (Gal 1:11–2:2), where it touches Revelation (Gal 1:12, the same passage), the same measure (Rev 1:9), and the heteronymic reading with what it asks.
