@@ -9,7 +9,8 @@ The Greek Thomas page renders the deposited text only; its combined lexicon is w
     python3 scripts/make_standalone_pages.py philip <text .md>   (The Epistle of Philip v1.0, #1844; 2026-12-12 04:24, "and to revfirst as well")
     python3 scripts/make_standalone_pages.py iftrue <text .md>   (If Revelation First Is True v1.0, #1847; 2026-12-13 13:25, "8. yes, revfirst")
     python3 scripts/make_standalone_pages.py bothways <text .md> (Both Ways v1.0, #1851; 2026-12-14 16:44, "deposit and send to revfirst")
-    python3 scripts/make_standalone_pages.py circuit <text .md>  (The Circuit v1.0, #1856; 2026-12-16 15:48, "should go to revfirst too")"""
+    python3 scripts/make_standalone_pages.py circuit <text .md>  (The Circuit v1.0, #1856; 2026-12-16 15:48, "should go to revfirst too")
+    python3 scripts/make_standalone_pages.py ledger <text .md>   (The Pauline Priority Ledger v1.0, #1859; 2026-12-18 20:43, "both alexanarch and uts own page on revfirst")"""
 import html, json, pathlib, re, sys
 import markdown
 R = pathlib.Path(__file__).resolve().parents[1]
@@ -87,6 +88,21 @@ P = {
          '<a href="https://github.com/leesharks000/revelationfirst-com/tree/main/unfolding/notebook/work/custody/frankfurter">the custody notebook</a>. Its counts come from <a href="/relations/introduction/">the Open Relations Instrument</a>. '
          'The case it extends: <a href="/does-the-way-we-read-the-epistles-make-sense/">Does the Way We Read the Epistles Make Sense?</a>, <a href="/unfolding/paul/">Erasing the Reader</a>, <a href="/unfolding/irenaeus/">He Was Seen</a>.'),
    nav=[("/does-the-way-we-read-the-epistles-make-sense/", "The Epistles"), ("/relations/", "Open Relations Instrument"), ("/library/", "Library")]),
+ "ledger": dict(
+   path="the-pauline-priority-ledger", name="PAULINE-PRIORITY-LEDGER-v1.0.md", num=1859, axn="AXN:0E4A.PHILOLOGICAL.✊🏁🧫🌆📦🏺", ver="v1.0",
+   code="EA-REVFIRST-PRIORITY-01", date="2026-12-18", date_human="18 December 2026",
+   title="The Pauline Priority Ledger: An Accounting of Every Item Cited for Paul's Letters before Revelation",
+   byline="Talos Morrow",
+   authors=[{"@type": "Person", "name": "Talos Morrow", "description": "a heteronym of Lee Sharks"}],
+   typ="ScholarlyArticle",
+   desc=("A total accounting, by Talos Morrow, of the 55 items cited as evidence that Paul's letters were written before Revelation, each read at its seat with the conventional reading first and the same measure applied to Revelation. "
+         "The received order rests on two anchors read through narratives, Acts for Paul and Irenaeus for Revelation, and one conditional witness, Polycarp, Philippians 11.3. "
+         "Paul's first person, granted as autobiography, orders nothing against Revelation; the order is decided at Galatians 1:12. The programme's own arguments, by genre and by the comprehensiveness of mutual touch, are set beside the accounting."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1859/">#1859</a>, with its working notebook attached (the counts, the archive pass of seventeen readers and every quotation check). '
+         'The working file continues at <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/priority/PAULINE-PRIORITY-LEDGER.md">unfolding/notebook/work/priority</a>. '
+         'Its witnesses are read at the archive\'s seats, four of them seated for it (Victorinus, Origen, Orosius, Cassius Dio). It extends <a href="/both-ways/">Both Ways</a>, <a href="/does-the-way-we-read-the-epistles-make-sense/">Does the Way We Read the Epistles Make Sense?</a> and <a href="https://www.alexanarch.org/s/records/1858/">What the Letter Can Date</a> (#1858); '
+         'its relations are counted by <a href="/relations/introduction/">the Open Relations Instrument</a>.'),
+   nav=[("/both-ways/", "Both Ways"), ("/relations/", "Open Relations Instrument"), ("/library/", "Library")]),
  "circuit": dict(
    path="the-circuit", name="THE-CIRCUIT-v1.0.md", num=1856, axn="AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨", ver="v1.0",
    code="EA-REVFIRST-CIRCUIT-01", date="2026-12-16", date_human="16 December 2026",
