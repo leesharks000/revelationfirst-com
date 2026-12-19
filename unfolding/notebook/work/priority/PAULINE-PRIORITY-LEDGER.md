@@ -1,6 +1,6 @@
-# The Pauline Priority Ledger — working file v0.14
+# The Pauline Priority Ledger — working file v1.1
 
-**Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
+**Status:** working file. v1.0 was deposited on 18 December 2026 as Alexanarch [#1859](https://www.alexanarch.org/s/records/1859/) (AXN:0E4A), byline Talos Morrow, with its own page at revelationfirst.com/the-pauline-priority-ledger/; this file continues it. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
 - 14:49: "yup. a total accounting of every item cited as evidence for pauline priority, from then till now."
 - 15:37: "what it comes down to is they all want paul to have been first. and no one will come out and say that but they really much prefer it, and i prefer a literary geneaology that makes fucking sense."
@@ -465,7 +465,7 @@
 - Witness:
   - Rev 13:3, 12, 14; 17:8, 11;
   - Tacitus, *Hist.* 2.8, "Achaia atque Asia falso exterritae velut Nero adventaret" (`tacitus`, historiae.txt l. 202);
-  - Suetonius, *Nero* 57 (seated volume; line to fix);
+  - Suetonius, *Nero* 57 (suetonius-nero.txt l. 328, 330);
   - *Sibylline Oracles* 4.119–124, 137–139; 5.137–154 (Geffcken).
 - Object: Revelation's composition.
 - Cited for: the wounded head healed, and the beast that was and is not, presuppose Nero's death in 68 and the growth of the return legend through the false Neros of 69, about 80 and 88. So the book is after 68, and on the developed form of the legend, late.
@@ -475,7 +475,23 @@
 - Same measure: C2 and C4 are two clues to one identification. They cumulate for the identification, and each has to be weighed for what it contributes. The date follows from the identification and from the legend's development, which is the second step.
 - Pass (v0.5): bounded: #1735 l. 202 (`counts/pass/BY-ROW.md`).
 
-- Status: **BOUNDED** (#1735 l. 202: the Nero identification, the returning beast included, does not date the text to Nero's lifetime). The development of the legend as a date is not argued. v0.4 had OPEN.
+- Read at the seats (v1.1, at Lee's question of 21:28: "are there any actual external sources for the legend of nero returning or is that circular bullshit itself made up to support a late revelation dating"):
+  1. *The legend is real, and external, from the year of his death.*
+     - Suetonius, *Nero* 57.1 (l. 328): after his death some set out his edicts "quasi uiuentis et breui magno inimicorum malo reuersuri", as though he were alive and would soon return, to his enemies' great harm.
+     - 57.2 (l. 330): "post uiginti annos … qui se Neronem esse iactaret", a pretender among the Parthians.
+     - Tacitus, *Hist.* 2.8 (historiae.txt l. 202), in 69: "Achaia atque Asia falso exterritae velut Nero adventaret, vario super exitu eius rumore eoque pluribus vivere eum fingentibus credentibusque". *Hist.* 1.2 (l. 6): "mota prope etiam Parthorum arma falsi Neronis ludibrio".
+     - None of this is made up. It is Roman, and it begins at once.
+  2. *In every external witness read at its seat, the returning Nero is alive.* The Roman witnesses believe him "uiuentis", and those who feigned or believed did so "vivere eum".
+     - The Sibyl has him flee: "καὶ τότ’ ἀπ’ Ἰταλίης βασιλεὺς μέγας οἷά τε δράστης φεύξετ’ ἄφαντος ἄπυστος ὑπὲρ πόρον Εὐφρήταο, ὁππότε δὴ μητρῷον ἄγος στυγεροῖο φόνοιο" (*Sib. Or.* 4.119–121, geffcken l. 8329–8331, OCR ϑ given as θ).
+     - Lactantius, *De mortibus persecutorum* 2.8 (lactantius-mortibus.txt): "unde illum quidam deliri credunt esse translatum ac uiuum reseruatum, Sibylla dicente matricidam profugum a finibus terrae esse uenturum". He was carried off and kept alive; Lactantius calls those who believe it mad and adds "quod nefas est credere".
+     - The Ascension of Isaiah 4.2 (Charles 1900, l. 4132–4178, from the Ethiopic): "Beliar … will descend from his firmament in the likeness of a man, a lawless king, the slayer of his mother". That is a demon in Nero's likeness, not Nero raised.
+  3. *Nero dead and raised, the form the late date needs, is not in any of them.* The received argument reads Revelation by "the developed form of the legend", a Nero returning from death. In the witnesses read here that form stands only in Revelation as the argument reads it. Rev 13:3 has a head "ὡς ἐσφαγμένην εἰς θάνατον" whose death-stroke "ἐθεραπεύθη"; 17:8 has the beast that "ἦν καὶ οὐκ ἔστιν, καὶ μέλλει ἀναβαίνειν ἐκ τῆς ἀβύσσου". The late date takes Revelation as the witness to the developed form, and then dates Revelation by that form. That is circular. Augustine's report (*De civitate Dei* 20.19) is not seated and is not read here.
+  4. *Same measure: Revelation's own source for the figure.* The head "ὡς ἐσφαγμένην" answers the Lamb "ἑστηκὸς ὡς ἐσφαγμένον" (5:6). The beast that "ἦν καὶ οὐκ ἔστιν, καὶ μέλλει" (17:8, 11) answers "ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος" (1:4, 1:8, 4:8). The beast is drawn as the counterfeit of the Lamb and of the one who is coming. The book supplies the death-and-return figure from its own titles, with no legend needed.
+- What the row returns, corrected in v1.1:
+  - *The legend:* real, Roman, from 68–69, and of a living Nero.
+  - *The identification of the beast with Nero:* a reading, which C4 bears on.
+  - *The late date:* granting the identification, the legend dates the book after 68 and no later. The step to "late" needs the dead-and-raised form, which the external witnesses read here do not attest. It is supplied by Revelation read as that form. In v0.1–v1.0 this row let "the growth of the return legend through the false Neros of 69, about 80 and 88" stand unread inside the received reading.
+- Status: **BOUNDED** (#1735 l. 202: the Nero identification, the returning beast included, does not date the text to Nero's lifetime). Read at the seats in v1.1: the legend's external witnesses give a living Nero from 68–69, and the developed form the late date needs is read out of Revelation itself. Nothing further is owed at the row except Augustine, *De civitate Dei* 20.19, not seated.
 **C3. Rev 17:10, the seven kings.**
 - Object: Revelation's composition.
 - Programme: #1735 ("permissive rather than coercive"); #1839 §9 (the count runs from Nero to Vespasian depending on the first king; Domitianic counts exist).
@@ -1213,7 +1229,7 @@ Lee's hypothesis (§0) is not used in any evidentiary row.
 
 Still owed: the checks in §1b that need seats not yet in the archive (G2's modern attributions, G4 at the seated Baur, A11's history in the scholarship, B8, B9's inscriptions, A1's Syll.³ 801 D, Jerome).
 
-The file remains a working file, not deposited. A deposit waits for Lee's word, with byline and venue asked first.
+v1.0 was deposited as #1859 under the byline Talos Morrow, 18 December 2026; this working file continues it (v1.1).
 
 ## Deposits cited
 
@@ -1221,6 +1237,8 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
+- **v1.1** (18 December 2026, about 21:50 ET, working file; the deposit #1859 stands at v1.0). At Lee's questions of 21:28 and 21:31 ("i certainly hope we're not contributing to further made up bullshit"), C2 read at the seats: Suetonius *Nero* 57.1–2, Tacitus *Hist.* 1.2 and 2.8, *Sib. Or.* 4.119–121, Lactantius *De mort. pers.* 2.8, and the Ascension of Isaiah 4.2. The legend is real and Roman, and of a living Nero. The dead-and-raised form the late date needs is not in those witnesses; it is read out of Revelation and then used to date it. Revelation's own source for the figure is the Lamb and the one who is coming (5:6; 1:4, 8; 4:8).
+- **v1.0** (18 December 2026, deposited as #1859, AXN:0E4A). At Lee's word, 20:43: byline Talos Morrow; deposited on alexanarch, with its own page on revelationfirst.com, linked into the Open Relations Instrument where relevant. The text is v0.14 with the head, the status lines and the version note changed; the working notebook is attached as pauline-priority-ledger-notebook.zip.
 - **v0.14** (18 December 2026, about 19:30 ET). At Lee's word, 19:09 ("lets onward to finish").
   - A12 engaged at full strength: what the "I" dates (Gal 1:11–2:2), where it touches Revelation (Gal 1:12, the same passage), the same measure (Rev 1:9), and the heteronymic reading with what it asks.
   - OPEN 0.
