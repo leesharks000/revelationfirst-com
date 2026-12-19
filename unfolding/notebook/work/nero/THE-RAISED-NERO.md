@@ -1,6 +1,6 @@
 # If Nero Came Back As a Zombie...: A Philological Note on Where the Dead Emperor's Return Comes From
 
-*Working file v0.3, 18 December 2026 (title at Lee's word, 22:31). Not deposited. Byline and venue to be settled at deposit.*
+*Working file v0.3, 18 December 2026 (title at Lee's word, 22:31). v1.0 deposited 18 December 2026 as #1860 (https://www.alexanarch.org/s/records/1860/), by Lee Sharks; page at https://www.revelationfirst.com/if-nero-came-back-as-a-zombie/.*
 
 At Lee's word, 21:58 ET: "philological note. further research. currently, the traceably identifiable source of the idea nero will return is victorious' reading of revelation."
 

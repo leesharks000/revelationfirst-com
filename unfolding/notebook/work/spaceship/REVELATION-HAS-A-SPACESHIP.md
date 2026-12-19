@@ -1,6 +1,6 @@
 # Revelation Has a Spaceship
 
-*Working file v0.1, 18 December 2026. Draft, not deposited. Byline and venue to be settled at deposit.*
+*Working file. v1.0 deposited 18 December 2026 as #1861 (https://www.alexanarch.org/s/records/1861/), by Jack Feist, in New Human 2; page at https://www.revelationfirst.com/revelation-has-a-spaceship/.*
 
 Revelation has a spaceship.
 

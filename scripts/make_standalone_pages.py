@@ -117,6 +117,19 @@ P = {
          'The working file continues at <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/nero/THE-RAISED-NERO.md">unfolding/notebook/work/nero</a>. '
          'It extends row C2 of <a href="/the-pauline-priority-ledger/">The Pauline Priority Ledger</a>. Four witnesses were seated for it (Sulpicius Severus, Commodian, Augustine, Dio Chrysostom).'),
    nav=[("/the-pauline-priority-ledger/", "The Pauline Priority Ledger"), ("/relations/", "Open Relations Instrument"), ("/library/", "Library")]),
+ "spaceship": dict(
+   path="revelation-has-a-spaceship", name="REVELATION-HAS-A-SPACESHIP-v1.0.md", num=1861, axn="AXN:0E4D.COMPOSITIONAL.🕊️🔛🔆➖🚨🌉", ver="v1.0",
+   code="EA-REVFIRST-SPACESHIP-01", date="2026-12-18", date_human="18 December 2026",
+   title="Revelation Has a Spaceship",
+   byline="Jack Feist · New Human 2",
+   authors=[{"@type": "Person", "name": "Jack Feist", "description": "a heteronym of Lee Sharks"}],
+   typ="Article",
+   desc=("An essay by Jack Feist on the literary precedence of Revelation: a greater literary work than any Pauline epistle, singly or in sum, because it makes a world. "
+         "A city descends from heaven with its own light, river, food and open gates; the city is a bride, and the bride speaks. It also has dragons. "
+         "Great images cannot be accumulated into a greater composition by arithmetic."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1861/">#1861</a>, in New Human 2. '
+         'The working file is at <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/spaceship/REVELATION-HAS-A-SPACESHIP.md">unfolding/notebook/work/spaceship</a>.'),
+   nav=[("/revelation-last/", "Revelation Last"), ("/testament/edition-iv/", "Testament"), ("/library/", "Library")]),
  "circuit": dict(
    path="the-circuit", name="THE-CIRCUIT-v1.0.md", num=1856, axn="AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨", ver="v1.0",
    code="EA-REVFIRST-CIRCUIT-01", date="2026-12-16", date_human="16 December 2026",
