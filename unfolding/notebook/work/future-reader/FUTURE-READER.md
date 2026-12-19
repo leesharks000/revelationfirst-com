@@ -1,6 +1,6 @@
 # The Future Reader: Inscription, Voice, and Historical Embodiment (working file v0.5)
 
-*Working file in the revelationfirst-com repository. To be its own deposit at the author's word; not deposited.*
+*Working file in the revelationfirst-com repository. Deposited in essay form as #1862, AXN:0E56.GENERATIVE.🌳🌪️♣️🌘🍁🌆, "The Future Reader: Inscription, Voice, and Historical Embodiment" (EA-FUTURE-READER-01), by Rebekah Cranes and Lee Sharks, 19 December 2026, at the author's word (12:21): "adopted. and lets give it to cranes and sharks. on revfirst too. lets deposit". Page: /the-future-reader/. This file stays as the record of how it was made.*
 
 *v0.1 (19 December 2026), opened at the author's word: "we now need to connect thee future reader framework with revelation first and testament... the future reader framework, specifically articulated in terms of sappho but substantially extended as a central transformative view on plato aristotle theophrastus and revelation new testament" (11:24); "what syllogizing can divide, the socket in philo - two loci of many" (11:25).*
 

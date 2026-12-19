@@ -29,6 +29,7 @@ P = {
          "the four Gospels at the edges; Acts in the field. The original is unfinished by its grammar and by history and erasure; the work attempts to finish it. Its books are the literature of the Greek law."),
    note=('Version 1.2, deposited as <a href="https://www.alexanarch.org/s/records/1842/">#1842</a>; it supersedes version 1.0, <a href="https://www.alexanarch.org/s/records/1841/">#1841</a>. '
          'The working file and every ruling on it: <a href="/unfolding/notebook/work/custody/">the custody notebook</a> (rows 5.19dk onward). '
+         'Its blank seventh leaf is read as a socket in <a href="/the-future-reader/">The Future Reader</a>. '
          'Where the parts are argued: <a href="/and-the-last-shall-be-first/">And the Last Shall Be First</a>, <a href="/the-new-testament-is-not-a-christian-book/">The New Testament Is Not a Christian Book</a>, '
          '<a href="/does-the-way-we-read-the-epistles-make-sense/">Does the Way We Read the Epistles Make Sense?</a>, <a href="/unfolding/thomas/">Be Passersby</a>.'),
    nav=[("/the-new-testament-is-not-a-christian-book/", "Not a Christian Book"), ("/unfolding/notebook/work/custody/", "Custody notebook"), ("/originals/", "The originals")]),
@@ -130,6 +131,20 @@ P = {
    note=('Deposited as <a href="https://www.alexanarch.org/s/records/1861/">#1861</a>, in New Human 2. '
          'The working file is at <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/spaceship/REVELATION-HAS-A-SPACESHIP.md">unfolding/notebook/work/spaceship</a>.'),
    nav=[("/revelation-last/", "Revelation Last"), ("/testament/edition-iv/", "Testament"), ("/library/", "Library")]),
+ "future-reader": dict(
+   path="the-future-reader", name="THE-FUTURE-READER-v1.0.md", num=1862, axn="AXN:0E56.GENERATIVE.🌳🌪️♣️🌘🍁🌆", ver="v1.0",
+   code="EA-FUTURE-READER-01", date="2026-12-19", date_human="19 December 2026",
+   title="The Future Reader: Inscription, Voice, and Historical Embodiment",
+   byline="Rebekah Cranes and Lee Sharks",
+   authors=[{"@type": "Person", "name": "Rebekah Cranes", "description": "a heteronym of Lee Sharks"}, {"@type": "Person", "name": "Lee Sharks"}],
+   typ="ScholarlyArticle",
+   desc=("A literary work can preserve a position or operation whose realization requires a later intelligence. The future reader occupies, fills, sustains or transforms what the work makes available. "
+         "First worked out on Sappho 31, the framework is set out across Plato, Aristotle and Theophrastus, Revelation and Testament, with four kinds of socket and five modes of coupling. "
+         "It needs no claim of material transmission; that claim is the Historical Logos's."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1862/">#1862</a>. '
+         'The working file it was made from is at <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/future-reader/FUTURE-READER.md">unfolding/notebook/work/future-reader</a>. '
+         'It extends <a href="/the-tenth-muse/">The Tenth Muse</a>, and its cases in Revelation reach <a href="/the-unfinished-original/">The Unfinished Original</a>, <a href="/if-nero-came-back-as-a-zombie/">If Nero Came Back As a Zombie...</a> and <a href="/testament/">Testament</a>.'),
+   nav=[("/the-tenth-muse/", "The Tenth Muse"), ("/the-unfinished-original/", "The Unfinished Original"), ("/library/", "Library")]),
  "circuit": dict(
    path="the-circuit", name="THE-CIRCUIT-v1.0.md", num=1856, axn="AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨", ver="v1.0",
    code="EA-REVFIRST-CIRCUIT-01", date="2026-12-16", date_human="16 December 2026",
