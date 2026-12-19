@@ -1,6 +1,6 @@
-# The Raised Nero: A Philological Note on Where the Dead Emperor's Return Comes From
+# If Nero Came Back As a Zombie...: A Philological Note on Where the Dead Emperor's Return Comes From
 
-*Working file v0.1, 18 December 2026. Not deposited. Byline and venue to be settled at deposit.*
+*Working file v0.2, 18 December 2026 (title at Lee's word, 22:31). Not deposited. Byline and venue to be settled at deposit.*
 
 At Lee's word, 21:58 ET: "philological note. further research. currently, the traceably identifiable source of the idea nero will return is victorious' reading of revelation."
 
@@ -12,7 +12,10 @@ At Lee's word, 21:58 ET: "philological note. further research. currently, the tr
 
 0.2. The living Nero is attested outside Revelation from the year of his death, and it is Roman. Nothing in this note disputes it.
 
-0.3. The raised Nero is attested only in readers of Revelation. The first datable one is Victorinus of Pettau, at Rev 13:3, and he shows the derivation in the sentence itself: "Neronem dicit … hunc ergo deus suscitatum mittere" (§4.1). With the witnesses seated so far, the traceably identifiable source of the raised Nero is Victorinus' reading of Revelation 13:3.
+0.3. The raised Nero is attested only as exegesis of Scripture. Its first datable and explicit derivation is Victorinus of Pettau at Rev 13:3, who shows it in the sentence itself: "Neronem dicit … hunc ergo deus suscitatum mittere" (§4.1). With the witnesses seated so far, the traceably identifiable source of the raised Nero is Victorinus' reading of Revelation 13:3. The later witnesses differ in how they get there, and are kept apart (§4.5):
+- Sulpicius derives a healed and kept Nero from Rev 13:3 quoted.
+- Commodian has a Nero from the underworld inside a Revelation-shaped eschatology, with no derivation shown.
+- Augustine's "nonnulli" reach a risen Nero from 2 Thess 2:7.
 
 0.4. The late date of Revelation uses the raised Nero as a later "form" of the legend, and dates the book by it (§1). If the form is first found as a reading of Revelation, it cannot date Revelation.
 
@@ -101,23 +104,34 @@ The evidence for (1) is external. The evidence for (2) is (3), Revelation read a
   2. the identification ("Neronem dicit");
   3. the Roman death, a suicide ("constat");
   4. the conclusion ("ergo"): God will send him raised.
-- The raised Nero is the verse, read as Nero, put together with the fact of his death. Victorinus is also the first extant reader to make the head Nero.
+- The raised Nero is the verse, read as Nero, put together with the fact of his death. Victorinus is also the first extant reader of Revelation to make the wounded head Nero.
 
 4.2. **Commodian** (`commodian-csel-15`, commodian.ocr.txt; his date is disputed and not argued here).
 - *Instructiones* 1.41.7 (l. 4792): "Cum fuerit autem Nero de inferno leuatus". The chapter's frame is Revelation's: "Tunc Babylon meretrix … incinefacta fauilla" (1.41.12, l. 4802).
 - *Carmen apologeticum* 825–830 (Dombart's count; l. 11971–11979): "Ex infero redit, qui fuerat regno praeceptus / Et diu seruatus cum pristino corpore notus. / Dicimus hunc autem Neronem esse uetustum, / Qui Petrum et Paulum prius puniuit in urbe. / Ipse redit iterum sub ipso saeculi fine / Ex locis apocryphis, qui fuit reseruatus in ista."
-- Both forms are joined in one figure: from the underworld, and kept in hidden places. It stands inside a Revelation eschatology.
+- Both forms are joined in one figure: from the underworld, and kept in hidden places. It stands inside a Revelation-shaped eschatology. Commodian quotes no verse for the raised Nero and shows no derivation; he is a witness to the form, not to its derivation.
 
 4.3. **Sulpicius Severus, *Chronica* 2.29.5–6** (`sulpicius-severus-csel-1`, sulpicius.ocr.txt l. 5131–5136).
 - "incertum an ipse sibi mortem consciuerit: certe corpus illius non repertum. unde creditur, etiam si se gladio ipse transfixerit, curato uulnere eius seruatus, secundum illud, quod de eo scriptum est: et plaga mortis eius curata est, sub saeculi fine mittendus, ut mysterium iniquitatis exerceat."
 - The warrant is given: "secundum illud, quod de eo scriptum est", followed by Rev 13:3 quoted. The healed wound comes from the verse. "mysterium iniquitatis" is 2 Thess 2:7. The body "non repertum" goes against Suetonius' tomb (§2.1).
+- What Sulpicius derives is not a resurrection. Even if Nero stabbed himself, the wound was healed and he was kept ("curato uulnere eius seruatus"), to be sent at the end. This is a third form, the mortal wound healed, and it is read straight off 13:3's "ἡ πληγὴ τοῦ θανάτου αὐτοῦ ἐθεραπεύθη".
 
 4.4. **Augustine, *De civitate Dei* 20.19.3** (`augustine-civitate-dei-dombart-ii`, civitate-dei-ii.ocr.txt l. 20414–20423).
 - Some read 2 Thess 2:7 as Nero: "Neronem voluerit intellegi, cuius iam facta velut Antichristi videbantur".
 - Then: "Unde nonnulli ipsum resurrecturum et futurum Antichristum suspicantur; alii vero nec occisum putant, sed subtractum potius … et vivum occultari".
 - The raised form follows from a reading ("Unde"). The living form is set beside it.
+- The reading is of 2 Thessalonians, not Revelation. Augustine supports an exegetically produced raised Nero. He does not by himself show a derivation from Revelation.
 
-4.5. Each witness to the raised Nero marks the derivation in his own words: "ergo" after the verse (Victorinus); "secundum illud, quod de eo scriptum est" (Sulpicius); "Unde" after the reading (Augustine). Commodian's form stands inside the book's own frame. None reports the raised Nero as a popular belief independent of Scripture. The only popular belief any of them reports is the living one: Lactantius' "quidam deliri", Augustine's "alii".
+4.5. The four, kept apart:
+
+| Witness | Form | Scriptural starting point | Derivation shown |
+|---|---|---|---|
+| Victorinus, at 13:3 | raised ("suscitatum") | Rev 13:3 | yes: "ergo" after the verse and the suicide |
+| Sulpicius, *Chron.* 2.29.6 | wound healed, kept ("seruatus") | Rev 13:3 quoted; 2 Thess 2:7 | yes: "secundum illud, quod de eo scriptum est" |
+| Augustine's "nonnulli", CD 20.19.3 | risen ("resurrecturum") | 2 Thess 2:7 | yes: "Unde" after the reading |
+| Commodian, *Instr.* 1.41; *Carm.* 825–830 | from the underworld, and kept | a Revelation-shaped frame (Babylon "meretrix") | no |
+
+None reports the raised Nero as a popular belief independent of Scripture. The only popular belief any of them reports is the living one: Lactantius' "quidam deliri", Augustine's "alii".
 
 ## 5. The Ascension of Isaiah: an apocalyptic power in Nero's form
 
@@ -127,13 +141,13 @@ The evidence for (1) is external. The evidence for (2) is (3), Revelation read a
 
 ## 6. What follows
 
-6.1. The raised Nero cannot date Revelation. The received argument's later form (§1.4, step 2) is first found as Revelation, read as it (Charles), or read out of it (Victorinus, Sulpicius).
+6.1. The raised Nero cannot date Revelation. The received argument's later form (§1.4, step 2) is first found as Revelation, read as it (Charles), or read out of it (Victorinus, explicitly). A resurrection inferred from Revelation cannot then serve as independent evidence for dating Revelation.
 
 6.2. Granting the identification, the living-Nero legend bounds the book after 68, and no later.
 
-6.3. The direction runs from Revelation's figure to the raised Nero, not from a legend to Revelation. The witnesses to the raised form cite the verse as its warrant.
+6.3. The direction runs from Revelation's figure to the raised Nero, not from a legend to Revelation. The two witnesses who cite Revelation for it cite 13:3 as the warrant: Victorinus for the raised Nero, Sulpicius for the healed one. Augustine's reach the risen form from 2 Thessalonians. No witness derives it from a legend.
 
-6.4. The eschatological Nero, the beast or Antichrist made Nero, is also first named by Victorinus ("Neronem dicit"). The first extant reader of 13:18 names three other candidates and affirms none (§3.3).
+6.4. The explicit identification of Revelation's wounded head with Nero ("Neronem dicit"), and the resurrection reading that follows from it, are first extant in Victorinus. The first extant reader of 13:18 names three other candidates and affirms none (§3.3). This is narrower than "the eschatological Nero". An apocalyptic Nero stands earlier in the Sibyl (5.33–34) and in the Ascension (4.2), each in a form other than raised and neither as a reading of Revelation (§0.5).
 
 6.5. The label "Nero redivivus" sets the raised form over witnesses who give the living one. Swete's "survival or resuscitation" and his "not in the sense which popular rumour attached to the phrase" are the received reading admitting it.
 
@@ -147,9 +161,9 @@ Searched 18 December. Nothing read beyond publicly available pages.
 
 ## 8. Bounds, and what would falsify
 
-8.1. **Falsifier:** a witness to Nero dead and raised that is independent of Revelation and earlier than Victorinus.
+8.1. **Falsifier:** a witness to Nero dead and raised that is independent of Revelation and earlier than Victorinus. Augustine's 2 Thessalonians reading is independent of Revelation in its starting point, but it is later than Victorinus. An earlier reading of 2 Thess 2:7 as a raised Nero would bear on the claim.
 
-8.2. Dates given here are the received ones and are not argued: Victorinus late third century; Sulpicius' *Chronica* about 403; Augustine's book 20 in the 420s. Commodian's date is disputed. If Commodian is earlier than Victorinus, he is the first witness. The claim then stands as "readers of Revelation", not as "Victorinus".
+8.2. Dates given here are the received ones and are not argued: Victorinus late third century; Sulpicius' *Chronica* about 403; Augustine's book 20 in the 420s. Commodian's date is disputed. If Commodian is earlier than Victorinus, he is the first witness. The claim then stands as "the form inside a Revelation-shaped eschatology", with Victorinus still the first explicit derivation.
 
 8.3. **Not seated, and owed:**
 - Dio Cassius on the pretenders (64.9; 66.19, through Xiphilinus);
@@ -174,4 +188,14 @@ Earlier seats used:
 - `victorinus-pettau-csel-49`, `suetonius-claudius-to-domitian`, `tacitus`, `lactantius`, `second-temple-pseudepigrapha` (Geffcken);
 - `ascension-of-isaiah-charles-1900`, `irenaeus-adversus-haereses`, `swete-apocalypse-1906`, `bousset-offenbarung-1906`, `gnt-nestle1904`.
 
-Every quotation is checked against its seat in `counts/v01-quotes-check.txt`.
+Every quotation is checked against its seat in `counts/v01-quotes-check.txt` (v0.1) and `counts/v02-quotes-check.txt` (v0.2).
+
+## Versions
+
+- **v0.2** (18 December 2026, about 22:45 ET).
+  - Title at Lee's word, 22:31: "If Nero Came Back As a Zombie...".
+  - A review, checked against the text and accepted:
+    - §6.4 narrowed to the explicit identification of the wounded head and the resurrection reading that follows from it. The Sibyl and the Ascension already have an apocalyptic Nero.
+    - Augustine's starting point is 2 Thessalonians, and Commodian shows no derivation. Each is kept apart from Victorinus' explicit derivation, in §0.3, §4.2, §4.4, §4.5 (now a table), §6.1, §6.3 and §8.
+  - One further point, from the seat: Sulpicius derives a healed and kept Nero, not a raised one (§4.3).
+- **v0.1** (18 December 2026, about 22:15 ET). At Lee's word, 21:58.
