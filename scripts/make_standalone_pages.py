@@ -10,7 +10,8 @@ The Greek Thomas page renders the deposited text only; its combined lexicon is w
     python3 scripts/make_standalone_pages.py iftrue <text .md>   (If Revelation First Is True v1.0, #1847; 2026-12-13 13:25, "8. yes, revfirst")
     python3 scripts/make_standalone_pages.py bothways <text .md> (Both Ways v1.0, #1851; 2026-12-14 16:44, "deposit and send to revfirst")
     python3 scripts/make_standalone_pages.py circuit <text .md>  (The Circuit v1.0, #1856; 2026-12-16 15:48, "should go to revfirst too")
-    python3 scripts/make_standalone_pages.py ledger <text .md>   (The Pauline Priority Ledger v1.0, #1859; 2026-12-18 20:43, "both alexanarch and uts own page on revfirst")"""
+    python3 scripts/make_standalone_pages.py ledger <text .md>   (The Pauline Priority Ledger v1.0, #1859; 2026-12-18 20:43, "both alexanarch and uts own page on revfirst")
+    python3 scripts/make_standalone_pages.py abundance <text .md> (An Abundance of Apocalypses v1.0, #1865; 2026-12-21 09:03, "that one should go to revfirst, too")"""
 import html, json, pathlib, re, sys
 import markdown
 R = pathlib.Path(__file__).resolve().parents[1]
@@ -161,6 +162,20 @@ P = {
          '<a href="/relations/introduction/">the Open Relations Instrument</a>, with <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/circuit/PAIR-01-RESULTS.md">PAIR-01</a>; '
          'its new seats are <a href="https://www.alexanarch.org/s/records/1855/">EA-CORPORA-48</a> (#1855). Every draft is kept in <a href="https://github.com/leesharks000/revelationfirst-com/tree/main/unfolding/notebook/work/drafts">the working drafts</a>.'),
    nav=[("/testament/edition-iv/", "Edition IV"), ("/revelation-last/", "Revelation Last"), ("/library/", "Library")]),
+ "abundance": dict(
+   path="an-abundance-of-apocalypses", name="AN-ABUNDANCE-OF-APOCALYPSES-v1.0.md", num=1865, axn="AXN:0E65.PHILOLOGICAL.☁️🧡↘️💜🪝☽", ver="v1.0",
+   code="EA-REVFIRST-APOKALYPSIS-01", date="2026-12-21", date_human="21 December 2026",
+   title="An Abundance of Apocalypses: The Noun ἀποκάλυψις in the New Testament and Beyond, Read as a Possible Reference to the Book of Revelation",
+   byline="Rebekah Cranes and Johannes Sigil · Provenance: Journal of Forensic Semiotics",
+   authors=[{"@type": "Person", "name": "Rebekah Cranes", "description": "a heteronym of Lee Sharks"}, {"@type": "Person", "name": "Johannes Sigil", "description": "a heteronym of Lee Sharks"}],
+   typ="ScholarlyArticle",
+   desc=("Every use of the noun ἀποκάλυψις in the New Testament outside Revelation, seventeen in all, read both ways: as a revelatory experience and as a reference to the book whose first words are Ἀποκάλυψις Ἰησοῦ Χριστοῦ. "
+         "The book reading is available at all seventeen, strong at ten, and wider in reach at five, including Galatians 1:12 and 2 Corinthians 12; the received reading is wider at six. "
+         "Before the letters the noun is rare and never a vision (four uses in the Septuagint, none in Philo or Josephus); after them it names books and disclosures received. An alternative lexicon entry, with its premises shown."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1865/">#1865</a> in Provenance: Journal of Forensic Semiotics. It tests the objection to <a href="/both-ways/">Both Ways</a> (#1851) that the noun meant an ecstatic experience, '
+         'at every locus; the citation it defends is the one argued in <a href="/unfolding/paul/">Erasing the Reader</a> (#1823). Its counts were run on the archive&rsquo;s seated texts, and its census and builder are in '
+         '<a href="https://github.com/leesharks000/alexanarch/tree/main/rebuild/abundance">rebuild/abundance</a>.'),
+   nav=[("/both-ways/", "Both Ways"), ("/unfolding/paul/", "Erasing the Reader"), ("/library/", "Library")]),
 }[which]
 out = R / P["path"]; out.mkdir(exist_ok=True)
 t = src.read_text(encoding="utf-8")
