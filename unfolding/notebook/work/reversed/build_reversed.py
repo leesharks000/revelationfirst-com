@@ -135,7 +135,7 @@ body.append(f'<p>It begins with the book\'s last words and ends with its first: 
             f'{stats["verses_divided"]} verses are divided. The build checks that every word of the source stands here once, and that reading the units back in reverse restores the source exactly.</p>')
 body.append('<p class="nav"><a href="#text">The text</a> · <a href="#compare">By the source verse</a> · '
             '<a href="reversed.json">Data · JSON</a> · <a href="REVELATION-LAST.md">Markdown</a> · '
-            '<a href="/unfolding/notebook/work/reversed/units.spec">The unit map</a></p>')
+            '<a href="/unfolding/notebook/work/reversed/units.spec">The unit map</a> · <a href="/revelation-as-a-play/">Its companion, the same text run forward: Revelation as a Play</a></p>')
 body.append('<h2 id="text">The text</h2><ol class="rev">')
 for u in edition:
     refs = " ".join(f'<a href="#{vid(re.sub(r"[a-j]$", "", s))}">{E(s)}</a>' for s in u["source"])

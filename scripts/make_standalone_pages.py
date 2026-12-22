@@ -11,6 +11,8 @@ The Greek Thomas page renders the deposited text only; its combined lexicon is w
     python3 scripts/make_standalone_pages.py bothways <text .md> (Both Ways v1.0, #1851; 2026-12-14 16:44, "deposit and send to revfirst")
     python3 scripts/make_standalone_pages.py circuit <text .md>  (The Circuit v1.0, #1856; 2026-12-16 15:48, "should go to revfirst too")
     python3 scripts/make_standalone_pages.py ledger <text .md>   (The Pauline Priority Ledger v1.0, #1859; 2026-12-18 20:43, "both alexanarch and uts own page on revfirst")
+    python3 scripts/make_standalone_pages.py circuit <text .md>  (The Circuit v1.1, #1867, superseding #1856; 2026-12-21 20:26, "version the two")
+    python3 scripts/make_standalone_pages.py play <text .md>     (The Score of the Testament v1.0, #1868, Revelation as a play; 2026-12-21 20:26, "deposit the third")
     python3 scripts/make_standalone_pages.py abundance <text .md> (An Abundance of Apocalypses v1.0, #1865; 2026-12-21 09:03, "that one should go to revfirst, too")"""
 import html, json, pathlib, re, sys
 import markdown
@@ -147,8 +149,8 @@ P = {
          'It extends <a href="/the-tenth-muse/">The Tenth Muse</a>, and its cases in Revelation reach <a href="/the-unfinished-original/">The Unfinished Original</a>, <a href="/if-nero-came-back-as-a-zombie/">If Nero Came Back As a Zombie...</a> and <a href="/testament/">Testament</a>.'),
    nav=[("/the-tenth-muse/", "The Tenth Muse"), ("/the-unfinished-original/", "The Unfinished Original"), ("/library/", "Library")]),
  "circuit": dict(
-   path="the-circuit", name="THE-CIRCUIT-v1.0.md", num=1856, axn="AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨", ver="v1.0",
-   code="EA-REVFIRST-CIRCUIT-01", date="2026-12-16", date_human="16 December 2026",
+   path="the-circuit", name="THE-CIRCUIT-v1.1.md", num=1867, axn="AXN:0E67.PHILOLOGICAL.☁️🌆👁️🕔❄️📌", ver="v1.1",
+   code="EA-REVFIRST-CIRCUIT-01", date="2026-12-21", date_human="21 December 2026",
    title="The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly's Answer",
    byline="Sparrow Wells · Grammata: Journal of Operative Philology",
    authors=[{"@type": "Person", "name": "Sparrow Wells"}],
@@ -157,11 +159,27 @@ P = {
          "Revelation, a book of a length to carry in memory, given whole in the assemblies by travelling speakers, with the hearers' answers written into it; the deacon as the one tested by the assembly; "
          "the letters named for speakers and those named for assemblies as call and response. Philo's Therapeutae, the Exagoge, the rhapsodes, the Mishnah's reader and translator, the synagogue of Alexandria, the Didache; "
          "the pairs of Testament Edition IV read whole and with an instrument whose result is mixed; the taking of Jerusalem as theatre; one measure for the circuit and the persecuted underground."),
-   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1856/">#1856</a> in Grammata. Its stage plan is <a href="/testament/edition-iv/">Testament, Edition IV</a>; its measure of the assay is the '
+   note=('Version 1.1, deposited as <a href="https://www.alexanarch.org/s/records/1867/">#1867</a> in Grammata, superseding v1.0 (<a href="https://www.alexanarch.org/s/records/1856/">#1856</a>, 16 December). '
+         'It adds the Jewish settings of the performance: the Sabbath Songs and the sealed thunders, the Therapeutae\u2019s night to sunrise, the reader and the one who explains, the covenant\u2019s Amen. '
+         'The book set as a play is <a href="/revelation-as-a-play/">Revelation as a Play</a> (#1868). Its stage plan is <a href="/testament/edition-iv/">Testament, Edition IV</a>; its measure of the assay is the '
          '<a href="https://www.alexanarch.org/s/records/1853/">Erratum to the Test of the Spirits</a> (#1853); its reversed book is <a href="/revelation-last/">Revelation Last</a>; its pairs are counted by '
          '<a href="/relations/introduction/">the Open Relations Instrument</a>, with <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/circuit/PAIR-01-RESULTS.md">PAIR-01</a>; '
          'its new seats are <a href="https://www.alexanarch.org/s/records/1855/">EA-CORPORA-48</a> (#1855). Every draft is kept in <a href="https://github.com/leesharks000/revelationfirst-com/tree/main/unfolding/notebook/work/drafts">the working drafts</a>.'),
-   nav=[("/testament/edition-iv/", "Edition IV"), ("/revelation-last/", "Revelation Last"), ("/library/", "Library")]),
+   nav=[("/testament/edition-iv/", "Edition IV"), ("/revelation-as-a-play/", "Revelation as a Play"), ("/revelation-last/", "Revelation Last"), ("/library/", "Library")]),
+ "play": dict(
+   path="revelation-as-a-play", name="THE-SCORE-OF-THE-TESTAMENT-v1.0.md", num=1868, axn="AXN:0E68.COMPOSITIONAL.♌⏰🔝🌳🪄🔥", ver="v1.0",
+   code="EA-REVFIRST-PERFORMANCE-01", date="2026-12-21", date_human="21 December 2026",
+   title="The Score of the Testament: Revelation as a Play, with Philo and the Songs of the Sabbath Sacrifice",
+   byline="Sparrow Wells (introduction and stage plan) and Jack Feist (the English) · Grammata: Journal of Operative Philology",
+   authors=[{"@type": "Person", "name": "Sparrow Wells", "description": "a heteronym of Lee Sharks"}, {"@type": "Person", "name": "Jack Feist", "description": "a heteronym of Lee Sharks"}],
+   typ="CreativeWork",
+   desc=("Revelation set as a play: every word of Nestle 1904 in its own order, divided among its speakers (the reader, the one in the midst, the seven messengers, the living beings, "
+         "the elders, the angels and voices, and the room), with Revelation Last's English facing it. 504 parts, 61 speakers; every assignment carries its basis. "
+         "An introduction reads the book as a score, beside the Sabbath Songs and Philo."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1868/">#1868</a> in Grammata. Its companion is <a href="/revelation-last/">Revelation Last</a> (#1854), the same text run backwards, '
+         'whose English it carries; its stage plan follows <a href="/the-circuit/">The Circuit</a> (#1867). The Greek and the English of each part stand side by side; the build that checks every word is '
+         '<a href="https://github.com/leesharks000/alexanarch/tree/main/drafts/performance-01">drafts/performance-01</a>.'),
+   nav=[("/revelation-last/", "Revelation Last"), ("/the-circuit/", "The Circuit"), ("/library/", "Library")]),
  "abundance": dict(
    path="an-abundance-of-apocalypses", name="AN-ABUNDANCE-OF-APOCALYPSES-v1.1.md", num=1865, axn="AXN:0E65.PHILOLOGICAL.🏗️🪸🛡️🍁🍀💙", ver="v1.1",
    code="EA-REVFIRST-APOKALYPSIS-01", date="2026-12-21", date_human="21 December 2026",
@@ -179,7 +197,7 @@ P = {
 }[which]
 out = R / P["path"]; out.mkdir(exist_ok=True)
 t = src.read_text(encoding="utf-8")
-if which in ("unfinished", "circuit"):
+if which == "unfinished" or (which == "circuit" and P["ver"] == "v1.0"):
     t = re.sub(r"^# [^\n]*\n+## [^\n]*\n+", "", t, count=1)
     if which == "unfinished":
         t = t.replace("](vision/", "](" + PLATES)
@@ -192,6 +210,8 @@ sys.path.insert(0, str(R / "scripts")); from md_lists import prepare
 # A deposit number at the head of a line or a note ("#1839, …") is text, not a heading: escape the sign (2026-12-11).
 body = markdown.markdown(prepare(re.sub(r"(^[ \t]*(?:[-*+][ \t]+|\d+\.[ \t]+)?|\]:[ \t]+)#(?=\d)", r"\1\\#", t, flags=re.M)), extensions=["fenced_code", "tables", "sane_lists", "footnotes"])
 body = re.sub(r"<(/?)h3>", r"<\1h4>", body); body = re.sub(r"<(/?)h2>", r"<\1h3>", body); body = re.sub(r"<(/?)h1>", r"<\1h2>", body)
+if which == "play":
+    body = re.sub(r"<p>(⟨[^⟩]*⟩.*?)</p>\s*<p>(.*?)</p>", r'<div class="face"><p lang="grc">\1</p><p lang="en">\2</p></div>', body, flags=re.S)
 body = body.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
 body = re.sub(r'<img alt="([^"]*)" src="([^"]+)"\s*/?>', r'<img alt="\1" src="\2" loading="lazy" class="plate">', body)
 URL = f"https://www.revelationfirst.com/{P['path']}/"; REC = f"https://www.alexanarch.org/s/records/{P['num']}/"
@@ -216,7 +236,7 @@ page = f"""<!DOCTYPE html>
 <link rel="stylesheet" href="/assets/msp-tokens.css">
 <link rel="stylesheet" href="/assets/type.css">
 {style}
-<style>.art h2{{margin-top:2.2em}} .art h3{{margin-top:1.8em}} .art h4{{margin-top:1.4em}} .art blockquote{{border-left:3px solid var(--gold);margin:1em 0;padding:.2em 1em}} .art p,.art li{{max-width:76ch;overflow-wrap:anywhere}} .art pre{{overflow-x:auto}} .tw{{overflow-x:auto;margin:12px 0}} .art table{{border-collapse:collapse;font-size:.92em;min-width:60%}} .art th{{font-family:var(--msp-mono);font-size:10.5px;text-align:left;color:#5c5e53;border-bottom:1px solid var(--rule);padding:4px 8px;letter-spacing:.05em}} .art td{{border-bottom:1px solid var(--rule);padding:6px 8px;vertical-align:top}} .art img.plate{{max-width:100%;height:auto;display:block;margin:1.2em 0 .3em;border:1px solid var(--rule)}} .art .footnote{{font-size:.9em}} .byline{{font-family:var(--msp-mono);font-size:12px;color:#5c5e53;margin:6px 0 2px}} .correction{{border:1px solid var(--rule);background:var(--panel);border-radius:6px;padding:12px 16px;margin:18px 0}}</style>
+<style>.art h2{{margin-top:2.2em}} .art h3{{margin-top:1.8em}} .art h4{{margin-top:1.4em}} .art blockquote{{border-left:3px solid var(--gold);margin:1em 0;padding:.2em 1em}} .art p,.art li{{max-width:76ch;overflow-wrap:anywhere}} .art pre{{overflow-x:auto}} .tw{{overflow-x:auto;margin:12px 0}} .art table{{border-collapse:collapse;font-size:.92em;min-width:60%}} .art th{{font-family:var(--msp-mono);font-size:10.5px;text-align:left;color:#5c5e53;border-bottom:1px solid var(--rule);padding:4px 8px;letter-spacing:.05em}} .art td{{border-bottom:1px solid var(--rule);padding:6px 8px;vertical-align:top}} .art img.plate{{max-width:100%;height:auto;display:block;margin:1.2em 0 .3em;border:1px solid var(--rule)}} .art .footnote{{font-size:.9em}} .byline{{font-family:var(--msp-mono);font-size:12px;color:#5c5e53;margin:6px 0 2px}} .correction{{border:1px solid var(--rule);background:var(--panel);border-radius:6px;padding:12px 16px;margin:18px 0}} .art .face{{display:grid;grid-template-columns:1fr 1fr;gap:1.4em;border-bottom:1px solid var(--rule);padding:.3em 0}} .art .face p{{margin:.2em 0;max-width:none}} .art [lang=grc]{{font-family:"Gentium Plus","Cardo","Times New Roman",serif}} @media(max-width:700px){{.art .face{{grid-template-columns:1fr;gap:.2em}}}}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
