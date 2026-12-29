@@ -1,0 +1,118 @@
+{
+  "schema": "testament-campaign-arrangement/v0.1",
+  "status": "proposed-for-author-review; not a released edition",
+  "title": "TESTAMENT",
+  "label": "Beginner",
+  "language": "en",
+  "scope": "All 27 received New Testament books, each included once. No text changed by the arrangement.",
+  "sequence": [
+    "revelation",
+    "romans",
+    "1corinthians",
+    "2corinthians",
+    "galatians",
+    "ephesians",
+    "philippians",
+    "colossians",
+    "1thessalonians",
+    "2thessalonians",
+    "1timothy",
+    "2timothy",
+    "titus",
+    "philemon",
+    "hebrews",
+    "james",
+    "1peter",
+    "2peter",
+    "1john",
+    "2john",
+    "3john",
+    "jude",
+    "matthew",
+    "mark",
+    "luke",
+    "john",
+    "acts"
+  ],
+  "blocks": [
+    {
+      "label": "Revelation",
+      "books": [
+        "revelation"
+      ]
+    },
+    {
+      "label": "Letters",
+      "books": [
+        "romans",
+        "1corinthians",
+        "2corinthians",
+        "galatians",
+        "ephesians",
+        "philippians",
+        "colossians",
+        "1thessalonians",
+        "2thessalonians",
+        "1timothy",
+        "2timothy",
+        "titus",
+        "philemon",
+        "hebrews",
+        "james",
+        "1peter",
+        "2peter",
+        "1john",
+        "2john",
+        "3john",
+        "jude"
+      ]
+    },
+    {
+      "label": "Gospels",
+      "books": [
+        "matthew",
+        "mark",
+        "luke",
+        "john"
+      ]
+    },
+    {
+      "label": "Acts",
+      "books": [
+        "acts"
+      ]
+    }
+  ],
+  "layout": {
+    "trim_in": [
+      6,
+      9
+    ],
+    "direction": "ordinary left-to-right",
+    "mirror": false,
+    "font": "Cardo",
+    "font_size_pt": 10.5,
+    "leading_pt": 13.6,
+    "finish": "matte paperback; cream paper subject to proof"
+  },
+  "source": {
+    "received": "New Heart English Bible (NHEB) identified in existing edition builder as public domain",
+    "reuse_directory": "testament/edition-2/modules",
+    "source_builder": "testament/edition-2/build_modules_en.py",
+    "pending": [
+      "Retrieve and verify exact Acts source from same NHEB release pinned in existing builder; add Acts module and validate against source.",
+      "Decide whether to use unmodified NHEB everywhere (recommended for Beginner) or disclose any authorial translation variants; check reused modules against pinned source before printing.",
+      "Verify final page geometry and actual print page count; do not assume research editions' count."
+    ]
+  },
+  "validation": {
+    "sequence_count": 27,
+    "unique_count": 27,
+    "existing_module_paths": 26,
+    "missing_module_paths": [
+      "acts"
+    ],
+    "performed": "repository-tree file-presence and manifest cardinality only; no text or PDF verification"
+  },
+  "editorial_note": "Conventional order within the letters and Gospels is a provisional editorial choice. The arrangement is offered as an act of reading, not proof of a historical chronology."
+}
