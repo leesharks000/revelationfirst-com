@@ -18,7 +18,7 @@ The Testament already exists in four research editions available at https://www.
 - Advanced — $85. Revelation at both entrances, no Acts; cloth or leatherette, gold lettering and two labeled Revelation ribbons.
 - Disciple — $169–199. Revelation mirrored in the center; Thomas inset, Philip restored; premium paper, sewn binding target, leatherette, named ribbons and protective finish.
 - Apostle — concept only, no pledge or price. Signed and numbered real leather, Thomas/Antioch double-spine construction and reader leaves. The price and whether production proceeds depend on interest and a verified working prototype.
-- Dramaturgy — $95–125. A score for voices rather than a conventional reading arrangement. Revelation's complete score exists at #1868. The remaining books are to be prepared; do not describe them as completed.
+- Dramaturge — $95–125. A score for voices rather than a conventional reading arrangement. Revelation's complete score exists at #1868. The remaining books are to be prepared; do not describe them as completed.
 - John the Baptist — $229–259 target. Disciple plus a finite term of access to SIGIL, a citation-grounded study companion. Do not activate a paid reward until the service is working and costed.
 - Complete physical collection — includes Apostle only after qualification; an interim four-book collection without Apostle is labeled accordingly, not confused with the four-architecture bundle promised in the working plan. Shipping extra until actual costs are known.
 
@@ -51,4 +51,4 @@ The other editions are controlled variations: use Edition IV as a layout source 
 Use PRINT-01's published benchmarks, not its planning prices as quotes. No contact until demand. Before any paid pledge, confirm supplied text, material availability, actual binding and page count, shipping, fulfillment, tax and fee allocations, replacements and paid labor. The campaign must pay for the author/editor's time as a distinct line item. No uncosted free labor from the author or collaborators.
 
 ## Open decisions
-Conventional order within letters and Gospels has been used provisionally; author can choose other orders. Artwork and materials are targets. Full Apostle, Dramaturgy and AI access remain gated. No prelaunch survey or campaign has been deployed; this is ready for development and review.
+Conventional order within letters and Gospels has been used provisionally; author can choose other orders. Artwork and materials are targets. Full Apostle, Dramaturge and AI access remain gated. No prelaunch survey or campaign has been deployed; this is ready for development and review.

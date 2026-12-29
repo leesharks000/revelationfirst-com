@@ -8,10 +8,10 @@ Decision: no printer outreach until there is demonstrated demand. Public price r
 | Beginner | $39 | 6×9 matte paperback, warm cream opaque paper, original Revelation-first sequence with Acts last; printed navigation marks |
 | Advanced | $85 | Cloth or quality leatherette hardback, foil title, cream paper and 2 bound ribbons marked REVELATION (opposed entrances); no Acts. Sewn binding preferred where supported. |
 | Disciple | $169–199 | Sewn leatherette, premium opaque paper, mirror-printed center, Thomas inset and Philip; 5–7 labeled ribbons, prepared endpapers, gilded or colored edges, slipcase if cost permits |
-| Dramaturgy | $95–125 | Performance text, cloth hardback or durable lay-flat sewn construction, generous margins; all books must be completed before delivery |
+| Dramaturge | $95–125 | Performance text, cloth hardback or durable lay-flat sewn construction, generous margins; all books must be completed before delivery |
 | John the Baptist | $229–259 | Disciple plus bounded access to grounded Testament AI; separately cost and define access term and usage |
 | Apostle | Unpriced, expression of interest only | Numbered/signed genuine leather, complex second spine for Thomas / mirror-printed Antioch, reader leaves, labeled ribbons, art-gilding, fitted box. No pledge until engineering and unit economics verified. |
-| Four-book bundle | $349–379 | Beginner, Advanced, Disciple, Dramaturgy; no Apostle commitment. |
+| Four-book bundle | $349–379 | Beginner, Advanced, Disciple, Dramaturge; no Apostle commitment. |
 | All editions | Deferred | Introduce full physical bundle including Apostle only when bindery quote and prototype support it. John the Baptist is an access variant; can offer study bundle separately. |
 
 Design objectives, not all vendor-confirmed. Preserve authored architecture rather than substitute a stock binding for Apostle. Page counts 760–804 are existing research-edition reference points; recompute each commercial edition individually. Ordinary PDF reflection is an imposition/content operation, not a second spine. Use monochrome sample spreads, paper opacity tests, and binding dummy; check readability of mirrored recto/normal verso, margins, gutter and opening/hinge behavior. Target high-opacity cream 70–80gsm conventional stock, 45–60gsm specialist Bible paper only after proof; thinness alone does not establish opacity. At 6×9, 400 leaves of 80gsm paper alone weigh ~1.115 kg before binding. For premium edition, distinguish faux leather/bonded leather/full-grain and edge paint vs actual gilt.

@@ -26,14 +26,14 @@ The campaign is itself a serial literary operation. Each edition changes somethi
 | ADVANCED | Remove Acts. Open from both ends. | Revelation at both covers, reading inward through Gospel and epistolary positions. No Acts, Thomas, Philip or Antioch. Experiment with the inner layout, using research Edition IV's bookend arrangement as a starting point. |
 | DISCIPLE | Restore Thomas and Philip. Open at the middle. | Central Revelation printed plain and mirrored; Thomas inset; two letter wings and four Gospel positions; reconstructed Epistle of Philip, not the conventional Nag Hammadi Gospel of Philip as such. No Acts or Antioch. |
 | APOSTLE | Add Antioch, and the leaves for the readers. | Disciple architecture, with a physical second spine or nested sewn book for Thomas facing Antioch, reader's leaves, premium production, signed and numbered. |
-| DRAMATURGY | Give the book its voices. | Revelation and the other books set as dramatic or recitation scores, not rewritten; speaker assignments, scenes, response parts and directions distinguished from the textual source. |
+| DRAMATURGE | Give the book its voices. | Revelation and the other books set as dramatic or recitation scores, not rewritten; speaker assignments, scenes, response parts and directions distinguished from the textual source. |
 | JOHN THE BAPTIST | Prepare the way for the reader. | Physical study edition (proposed: Disciple) plus time-bounded access to SIGIL, a source-grounded Testament study companion. Not a change in canon or a promise of unlimited AI access. |
 
 **Four-architecture bundle:** Beginner, Advanced, Disciple, Apostle.
-**Five-book bundle:** all four plus Dramaturgy.
+**Five-book bundle:** all four plus Dramaturge.
 **Complete study bundle:** five-book bundle plus John the Baptist/SIGIL access, without requiring purchase of a redundant Disciple copy.
 
-Dramaturgy is a lateral edition in a different medium, not a claim to be spiritually or intellectually above the other readers. John the Baptist is a service-enhanced offering; whether it gets a separate binding or a distinctive study insert is open.
+Dramaturge is a lateral edition in a different medium, not a claim to be spiritually or intellectually above the other readers. John the Baptist is a service-enhanced offering; whether it gets a separate binding or a distinctive study insert is open.
 
 ### Editorial decisions owed before freezing the edition manifests
 
@@ -41,7 +41,7 @@ Dramaturgy is a lateral edition in a different medium, not a claim to be spiritu
 - Advanced: specify the exact direction and physical mirror rule, location of Gospels, Hebrews and personal letters. A placeholder unfilled seventh position is not yet a reader's-leaves feature.
 - Disciple: fix the west/east positions from the chosen research variant; reserve the seventh named-sender place for later completion and avoid implying that the Apostle features already occur in this SKU.
 - Choose a common English base (proposed NHEB) and decide whether the three explicitly bracketed Johannine translation variants appear in all editions or only certain ones; retain the received rendering in the notes where the new rendering is used. Do not introduce changes silently.
-- Fix Dramaturgy's corpus membership: proposed full Apostle corpus without Acts, with Acts available separately as a framed appendix if Lee elects. The user asked for Revelation and the rest of the books as plays; no reduced sample is to be marketed as the finished score.
+- Fix Dramaturge's corpus membership: proposed full Apostle corpus without Acts, with Acts available separately as a framed appendix if Lee elects. The user asked for Revelation and the rest of the books as plays; no reduced sample is to be marketed as the finished score.
 - Name and seat new manifests as campaign variants, not overwrites of EA-TESTAMENT-01–04. New identifiers follow actual deposits. "Beginner" etc. remain labels outside the title *Testament*.
 
 ---
@@ -72,10 +72,10 @@ Existing research PDFs are not identical to the proposed campaign editions. None
 | [Gospel of Antioch · #71](https://www.alexanarch.org/s/records/71/) | Modern authored Gospel by Lee Sharks; paired 114-logion English module already prepared | Apostle's paired book, labeled as a modern literary addition, not an ancient witness. |
 | [Completion of Jack Feist · #1817](https://www.alexanarch.org/s/records/1817/) | Existing epigraph for the seventh reader position, 18:7 | Apostle reader's leaves and colophon. |
 | [Epistle to the Human Diaspora · #402](https://www.alexanarch.org/s/records/402/) | Existing in research Edition II and reusable module; dropped in III/IV | Archive it; not in the newly proposed campaign ladder absent a new ruling. |
-| [Revelation Last · #1854](https://www.alexanarch.org/s/records/1854/) | Jack Feist's reverse-composed Greek/English text and reversed JSON | Dramaturgy's English donor and a campaign reading sample; not a silent substitute for NHEB in the ordinary physical editions. |
+| [Revelation Last · #1854](https://www.alexanarch.org/s/records/1854/) | Jack Feist's reverse-composed Greek/English text and reversed JSON | Dramaturge's English donor and a campaign reading sample; not a silent substitute for NHEB in the ordinary physical editions. |
 | [Erratum #1853](https://www.alexanarch.org/s/records/1853/) | Existing translation correction, recorded in III/IV revised colophons | Version gate for print and SIGIL; keep the previous readings retrievable. |
 
-### 2.3 Dramaturgy: already begun at full textual scale
+### 2.3 Dramaturge: already begun at full textual scale
 
 [The Score of the Testament, v1.0](https://www.revelationfirst.com/revelation-as-a-play/) (EA-REVFIRST-PERFORMANCE-01, Sparrow Wells and Jack Feist, 21 December; source file `revelation-as-a-play/THE-SCORE-OF-THE-TESTAMENT-v1.0.md`).
 
@@ -150,7 +150,7 @@ Reuse the visual schema but translate it into an executable physical constructio
 
 **Exit:** structural approval and firm written quote. Cap this tier at bindery capacity. No promises of a custom binding before this gate.
 
-### P3 — Dramaturgy
+### P3 — Dramaturge
 
 - Reuse the existing Revelation score without rewriting it.
 - Pilot four representative units: Matthew (scene and speech), Galatians (recitation/epistolary voice), Thomas (dialogue/logia), Philip (layered epistolary voice).
@@ -240,7 +240,7 @@ Use actual prototypes or clearly labeled concept views; original sound or spoken
 | Advanced | 75 |
 | Disciple | 150 |
 | Apostle (limited, signed) | 450 |
-| Dramaturgy | 95 |
+| Dramaturge | 95 |
 | John the Baptist (Disciple plus bounded SIGIL access) | TBD after AI cost tests |
 | Reader bundle (Beginner + Advanced) | 100 |
 | Study collection (Beginner + Advanced + Disciple) | 235 |
@@ -275,13 +275,13 @@ Kickstarter is all-or-nothing and its published fee guidance is 5% platform plus
 | Proposed window | Work and deliverable |
 |---|---|
 | Weeks 1–2 | Freeze manifests; seat Acts; build Beginner and Advanced; map Disciple exclusions. Create first gallery and short landing-page copy. |
-| Weeks 2–4 | Disciple proof; prototype Apostle binding, start binder quotes; dramaturgy pilot and SIGIL retrieval prototype. |
+| Weeks 2–4 | Disciple proof; prototype Apostle binding, start binder quotes; dramaturge pilot and SIGIL retrieval prototype. |
 | Weeks 4–6 | Physical proof iteration and photography; score corpus batching with QA; SIGIL citation benchmark; shipping estimates and pledge economics. |
 | Weeks 6–8+ | Freeze campaign scope only after production gates. Final video, reward page, risk disclosure, AI-use disclosure and prelaunch outreach. |
 | Campaign (proposed 30 days) | Regular evidence/production updates and capacity tracking. No new unfunded stretch commitments. |
 | Postfunding | Contract print/bindery work, finish declared outstanding manuscript/service scope, production proofs, fulfillment and study-access activation. Dates derived from quotes; no shipping window promised yet. |
 
-The calendar is a planning range, not a deadline; the full dramaturgy manuscript and complex binding may require materially longer. Work streams can overlap but launch is conditional on credible production and fulfillment plans for every promised reward.
+The calendar is a planning range, not a deadline; the full dramaturge manuscript and complex binding may require materially longer. Work streams can overlap but launch is conditional on credible production and fulfillment plans for every promised reward.
 
 **Launch gate:** approved scope; real proof for each type of object; quoted cost/lead times; documentary source and license ledger; editorial QA; workable funding goal; funded SIGIL service or excluded SKU; campaign copy that matches the artifacts; fulfillment lead and backup plan.
 
@@ -292,7 +292,7 @@ The calendar is a planning range, not a deadline; the full dramaturgy manuscript
 A new staging directory, proposed under `revelationfirst-com/testament/kickstarter/`:
 - `WORKPLAN.md`
 - `material-inventory.json` (record, path, version, status, source, use, next action)
-- `editions/{beginner,advanced,disciple,apostle,dramaturgy}.json`
+- `editions/{beginner,advanced,disciple,apostle,dramaturge}.json`
 - `sigil/{SPEC.md,eval-cases.json,usage-budget.csv}`
 - `proofs/`, `binder/`, `campaign/`, `budget/`
 - `DECISIONS.md` (dated rulings; no silent changes)
@@ -301,7 +301,7 @@ This directory has not been created in Git. The present document is a standalone
 
 ### Immediate tranche
 
-1. Approve commercial edition manifests, especially the exact Advanced and Disciple directions, Dramaturgy membership and John the Baptist physical companion.
+1. Approve commercial edition manifests, especially the exact Advanced and Disciple directions, Dramaturge membership and John the Baptist physical companion.
 2. Create a complete Acts source module and actual Beginner arrangement/linear build.
 3. Produce Advanced and Disciple sample spreads using the existing modules and typesetters.
 4. Ask a bookbinder for a paid preliminary feasibility review of the second spine using the existing visual schema.
