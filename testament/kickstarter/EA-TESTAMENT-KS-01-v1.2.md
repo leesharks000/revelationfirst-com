@@ -1,7 +1,7 @@
 # THE TESTAMENT — Kickstarter
 ## Work plan, materials inventory, and campaign development
 
-**EA-TESTAMENT-KS-01 · Work plan v1.1 · 29 December 2026**
+**EA-TESTAMENT-KS-01 · Work plan v1.2 · 29 December 2026**
 **Lee Sharks · Revelation First / Crimson Hexagonal Archive**
 **© Lee Sharks. All rights reserved**, following *Testament*, the book this campaign sells. The works reprinted or reconstructed inside the editions keep their own licences, which are theirs and not the edition's; that distinction is recorded on the edition records and is not altered here.
 
@@ -40,7 +40,9 @@ Dramaturge is a lateral edition in a different medium, not a claim to be spiritu
 
 **The Apostle's standing, ruled 29 December 2026.** The Apostle is the only one of these books the author actually wants to print, so it is the goal of the campaign rather than a stretch goal contingent on a binder's quote. It is the edition that carries the seventh position open for the reader, and writing in it is meant to be a real act and a somewhat intimidating one: the blank leaf is not for journaling, and its formal difficulty is what makes the position sacred as a function of the work's form. It is the object meant to be passed down.
 
-This ruling moves a gate rather than removing one. The campaign does not take a pledge for an object no one has yet built — that would risk the one edition that matters most. Instead the binding engineering of P2 moves to the front of the schedule, ahead of launch, so that the Apostle is offered on the strength of a completed structural dummy and a firm written quote rather than on hope. The sequence is: prove the construction, then launch with the Apostle as the headline. What is forbidden is holding it back behind demand thresholds, pricing it as an unreachable tier, or omitting it from the collection; what remains required is that it be buildable before it is sold.
+This ruling removes a gate and does not relocate one. **No prototype of the Apostle is required before the campaign launches**, and the plan does not make one a precondition of anything. An earlier draft of this section moved the binding engineering ahead of launch and made its exit a launch condition; that was the same contingency in another place, and it is withdrawn. Producing a structural dummy costs money before any money has come in, which is precisely the constraint the campaign exists to relieve.
+
+The Apostle is therefore offered at launch, priced, in the collection, as the campaign's declared goal. The binding engineering of P2 proceeds on funded time. What is forbidden is holding the Apostle back behind demand thresholds, pricing it as an unreachable tier, omitting it from the collection, or making it wait on an object nobody has paid for yet.
 
 ### Editorial decisions owed before freezing the edition manifests
 
@@ -328,9 +330,9 @@ Part of that audience will find the second move the natural continuation of the 
 | Proposed window | Work and deliverable |
 |---|---|
 | Weeks 1–2 | Freeze manifests; seat Acts; build Beginner and Advanced; map Disciple exclusions. Create first gallery and short landing-page copy. |
-| Weeks 2–4 | **Apostle binding engineering as the schedule's critical path** — paper dummy to scale, construction comparison, binder quotes. Disciple proof; dramaturge pilot and SIGIL retrieval prototype. |
+| Weeks 2–4 | Disciple proof; dramaturge pilot and SIGIL retrieval prototype. Apostle binder conversations may begin here at no cost, but nothing in the schedule waits on them. |
 | Weeks 4–6 | Physical proof iteration and photography; score corpus batching with QA; SIGIL citation benchmark; shipping estimates and pledge economics. |
-| Weeks 6–8+ | Freeze campaign scope only after production gates, the Apostle's among them. Final video, reward page, risk disclosure, AI-use disclosure and prelaunch outreach. |
+| Weeks 6–8+ | Freeze campaign scope after the production gates that apply to printed editions. Final video, reward page, risk disclosure, AI-use disclosure and prelaunch outreach. |
 | Campaign (proposed 30 days) | Regular evidence/production updates and capacity tracking. No new unfunded stretch commitments. |
 | Postfunding | Contract print/bindery work, finish declared outstanding manuscript/service scope, production proofs, fulfillment and study-access activation. Dates derived from quotes; no shipping window promised yet. |
 
@@ -338,7 +340,7 @@ The calendar is a planning range, not a deadline; the full dramaturge manuscript
 
 **Launch gate:** approved scope; real proof for each type of object; quoted cost/lead times; documentary source and license ledger; editorial QA; workable funding goal; funded SIGIL service or excluded SKU; campaign copy that matches the artifacts; fulfillment lead and backup plan.
 
-**Apostle condition on the launch gate.** Because the Apostle is offered from launch rather than gated behind demand (§1), P2's exit is a precondition of launch and not a mid-campaign milestone: a completed structural dummy that opens and turns, photographed, and a firm written quote with a stated capacity. The reward quantity is capped at that capacity. If the construction cannot be proved before launch, the campaign waits; it does not launch with the Apostle as a promise or without it.
+**The Apostle carries no launch condition.** It is offered at launch, priced, with no prototype, dummy or quote required first (§1). Binding engineering runs on funded time. Where the launch gate above calls for a real proof of each type of object, that applies to the editions being manufactured by the printers already surveyed; the Apostle's hand construction is the work the campaign funds, not work the campaign waits on.
 
 ---
 
@@ -383,7 +385,7 @@ This plan is the campaign's guide from here to launch, so every decision it wait
 
 1. Approve the commercial manifests, above all Advanced's and Disciple's directions, Dramaturge's membership and John the Baptist's physical companion.
 2. Build the Acts source module from the pinned NHEB source, by a campaign-only extraction path that leaves the deposited research editions untouched, and a linear Beginner build. This is the one hard textual gap: Edition II's builder carries 26 of the 27 books and Acts is absent from its name and title maps, while the source it draws on contains Acts — so the work is a builder change, not a sourcing problem.
-3. Commission the paid bookbinder feasibility review of the second spine against the existing visual schema. By §1's ruling this is the critical path, not a later contingency.
+3. Open bookbinder conversations about the second spine where that costs nothing, and commission the paid feasibility review when there is money to commission it with. By §1 this is funded work, not a precondition; nothing in the immediate tranche waits on it.
 4. Produce Advanced and Disciple sample spreads from the existing modules and typesetters.
 5. Draft the first four non-Revelation dramatic units and the first SIGIL answer demonstrator.
 6. Price the proof objects and stand up the sign-up page — not a live campaign.
@@ -396,6 +398,7 @@ This plan is the campaign's guide from here to launch, so every decision it wait
 |---|---|---|
 | 2026-12-29 | Five editions plus bundles, named Beginner, Advanced, Disciple, Apostle, Dramaturge; the sequence is: put the end at the beginning, remove Acts, add Thomas and Philip, add Antioch and the leaves for the readers. | §1 |
 | 2026-12-29 | The Apostle is the campaign's goal and not a stretch goal contingent on a binder's quote; it carries the seventh position open for the reader, and the difficulty of that leaf is formal and intended. | §1, §7 launch gate, §2.1a |
+| 2026-12-29 (later) | **No prototype of the Apostle is required before launch.** An earlier draft made P2's exit a launch condition; the author withdrew it — "i am in no way committing to producing a prototype of apostle before launching the campaign". The Apostle is offered at launch, priced, with binding engineering on funded time. | §1, §7 |
 | 2026-12-29 | Dramaturgy renamed **Dramaturge** throughout. | the whole document |
 | 2026-12-29 | The campaign's bundles are the four-architecture, five-book and complete-study bundles only; collections omitting the Apostle are withdrawn. | §1 |
 | 2026-12-29 | This plan is **all rights reserved**, following *Testament* rather than the archive's CC BY 4.0 default. The campaign apparatus goes with the book it sells. | front matter, Terms |
